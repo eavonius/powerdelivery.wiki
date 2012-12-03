@@ -9,6 +9,14 @@ string - A relative path into which compiled assets should be placed that are ge
 #### $properties (optional)
 hash - A PowerShell hash containing name/value pairs to set as MSBuild properties.
 #### $toolsVersion (optional)
-string - The version of the .NET framework to target (2.0, 3.5, 4.0, etc.). The default value is 4.0.
+string - The version of the .NET framework to target ("2.0", "3.5", "4.0", etc.). The default is "4.0".
 #### $verbosity (optional)
-string - The verbosity of this MSBuild compilation. The default value is "m".
+string - The verbosity of this MSBuild compilation. The default is "m".
+#### $buildConfiguration (optional)
+string - The build configuration ("Debug", "Release" etc.) of this MSBuild complation. The default is "Debug".
+#### $flavor (optional)
+string - The platform configuration (x86, x64 etc.) of this MSBuild complation. The default is "x86".
+#### $ignoreProjectExtensions (optional)
+string - A semicolon-delimited list of project extensions (".smproj;.csproj" etc.) of projects in the solution to not compile.
+#### $dotNetVersion (optional)
+string - The .NET version to use for resolving assembly references during compilation. Defaults to the version specified in the project file being built.
