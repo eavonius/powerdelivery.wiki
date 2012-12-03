@@ -1,9 +1,6 @@
-powerdelivery
--------------
+PowerDelivery is a Microsoft Team Foundation Server build template and Windows PowerShell framework for Continuous Delivery.
 
-Microsoft Team Foundation Server build template and Windows PowerShell framework for Continuous Delivery.
-
-What is it?
+What is Continuous Delivery?
 -----------
 
 Continuous Delivery is a set of practices to reduce the time it takes to go from an idea to getting it into users' hands. 
