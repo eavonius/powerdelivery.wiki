@@ -1,3 +1,5 @@
+This page provides a background on the PowerDelivery project.
+
 What is Continuous Delivery?
 -----------
 
