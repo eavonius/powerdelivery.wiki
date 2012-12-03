@@ -39,5 +39,5 @@ What's included?
 * A PowerShell script that implements Continous Delivery logic and process needed by any build based on PowerDelivery.
 * A default Build script you can start with that includes hooks for the various steps in your build.
 * A set of comma-separated files to use for storing the configuration differences between your environments. For instance, your local computer, development, test, and production environment probably use a different database.
-* PowerShell cmdlets that [help with writing builds](wiki/build-helper-cmdlets).
-* PowerShell cmdlets that [perform typical build activities](wiki/build-activity-cmdlets).
+* PowerShell cmdlets that [help with writing builds][build-helper-cmdlets].
+* PowerShell cmdlets that [perform typical build activities][build-activity-cmdlets].
