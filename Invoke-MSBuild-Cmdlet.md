@@ -5,4 +5,10 @@ The Invoke-MSBuild cmdlet is used to compile a MSBuild-compatible project or sol
 #### $projectFile
 string - A relative path at or below the script directory that contains an MSBuild project or solution to compile.
 #### $outDir (optional)
-string - A relative path into which compiled assets should be placed that are generated during the build. These assets will be copied to the drop location of the build if the compilation is successful. The default value of this parameter is the root of the drop location.
+string - A relative path into which compiled assets should be placed that are generated during the build. These assets will be copied to the drop location of the build if the compilation is successful. The default value is the root of the drop location.
+#### $properties (optional)
+hash - A PowerShell hash containing name/value pairs to set as MSBuild properties.
+#### $toolsVersion (optional)
+string - The version of the .NET framework to target (2.0, 3.5, 4.0, etc.). The default value is 4.0.
+#### $verbosity (optional)
+string - The verbosity of this MSBuild compilation. The default value is "m".
