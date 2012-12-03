@@ -30,7 +30,7 @@ string - The name of the TFS Team Project this build is contained in.
 
 ## Get-BuildWorkspaceName()
 ### Returns
-string - The name of the local TFS workspace copy of the source. Useful if you need to perform any TFS operations using the tf.exe command-line untility.
+string - The name of the local TFS workspace copy of the source. Useful if you need to perform any TFS operations using the tf.exe command-line utility.
 
 ## Get-CollectionUri()
 ### Returns
