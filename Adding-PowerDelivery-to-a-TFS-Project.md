@@ -1,0 +1,1 @@
+Describe how to add the template, modules, build script, and environment configuration files to a TFS project.
