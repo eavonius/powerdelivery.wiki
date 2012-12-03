@@ -1,53 +1,48 @@
 These are cmdlets you can call in your modules or main script when working with PowerDelivery.
 
-## Get-BuildOnServer
-### Parameters
-None.
+## Get-BuildOnServer()
 ### Returns
-Whether or not the build is occurring on TFS or a local computer.
+boolean - Whether or not the build is occurring on TFS or a local computer.
 
-function Get-BuildAppVersion() {
-    return $global:pdlvry_buildAppVersion;
-}
+## Get-BuildAppVersion()
+### Returns
+string - The version of the application with the 4th segment being the TFS changeset number.
 
-function Get-BuildEnvironment() {
-    return $global:pdlvry_environment
-}
+## Get-BuildEnvironment()
+### Returns
+string - The environment the build is running against ('Local', 'Commit', 'Test', 'CapacityTest', or 'Production')
 
-function Get-BuildDropLocation() {
-    return $global:pdlvry_dropLocation
-}
+## Get-BuildDropLocation()
+### Returns
+string - The UNC path to drop built assets into that you want to retain after the build finishes.
 
-function Get-BuildChangeSet() {
-    return $global:pdlvry_changeSet
-}
+## Get-BuildChangeSet()
+### Returns
+string - The changeset string from TFS (e.g. C3201)
 
-function Get-BuildRequestedBy() {
-    return $global:pdlvry_requestedBy
-}
+## Get-BuildRequestedBy()
+### Returns
+string - The username of the Active Directory account that requested the build should start.
 
-function Get-BuildTeamProject() {
-    return $global:pdlvry_teamProject
-}
+## Get-BuildTeamProject()
+### Returns
+string - The name of the TFS Team Project this build is contained in.
 
-function Get-BuildWorkspaceName() {
-    return $global:pdlvry_workspaceName
-}
+## Get-BuildWorkspaceName()
+### Returns
+string - The name of the local TFS workspace copy of the source. Useful if you need to perform any TFS operations using the tf.exe command-line untility.
 
-function Get-CollectionUri() {
-    return $global:pdlvry_collectionUri
-}
+## Get-CollectionUri()
+### Returns
+string - The URI of the TFS Team Collection that contains the project being built.
 
-function Get-BuildUri() {
-    return $global:pdlvry_buildUri
-}
+## Get-BuildUri()
+### Returns
+string - The URI of this specific build run.
 
-function Get-BuildSetting($name) {
-	ForEach ($envVar in $global:pdlvry_envConfig) {
-		if ($envVar.Name -eq $name) {
-			return $envVar.Value
-		}
-	}
-	
-	throw "Couldn't find build setting '$name'"
-}
+## Get-BuildSetting($name)
+### Parameters
+#### $name
+string - The name of a setting in the .csv file for the current build's target environment.
+### Returns
+string - The value that matches the requested setting
