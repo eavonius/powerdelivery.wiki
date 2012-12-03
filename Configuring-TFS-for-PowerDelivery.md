@@ -1,0 +1,1 @@
+Describe how to setup the build server with PSAKE, open ports, and setup the pipeline database.
