@@ -28,3 +28,5 @@ which are called in each environment.
     <td>TestCapacity</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td>
   </tr>
 </table>
+
+In addition to the above functions, you may also add a function with the same name starting with "Pre" and "Post" as needed if you need something to happen before or after a step, but only when it occurs. For example you can add a "PreCompile" and/or "PostCompile" function to your script.
