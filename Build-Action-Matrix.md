@@ -29,4 +29,4 @@ which are called in each environment.
   </tr>
 </table>
 
-In addition to the above functions, you may also add a function with the same name starting with "Pre" and "Post" as needed if you need something to happen before or after a step, but only when it occurs. For example you can add a "PreCompile" and/or "PostCompile" function to your script and these will get called before and after "Compile" respectivly, but only when it applies in the matrix.
+In addition to the above functions, you may also add a function with the same name starting with "Pre" and "Post" as needed if you need something to happen before or after a step, but only when it occurs. For example you can add a **PreCompile** and/or **PostCompile** function to your script and these will get called before and after *Compile* respectively, but only when it applies in the matrix.
