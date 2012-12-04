@@ -6,6 +6,7 @@ PowerDelivery is a Microsoft Team Foundation Server build template and Windows P
 
 ## Getting started
 1. [[Configure TFS for PowerDelivery|Configuring TFS for PowerDelivery]]
+2. [[Pick a build template to use|Templates]]
 2. [[Add PowerDelivery to a TFS project|Adding PowerDelivery to a TFS Project]]
 3. [[Create Environment Builds|Creating Environment Builds]]
 
