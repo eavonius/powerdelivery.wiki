@@ -17,8 +17,6 @@ PowerDelivery is framework that uses [[Microsoft Team Foundation Server|http://m
 ## Using PowerDelivery
 * [[Building Locally]]
 * [[Building on TFS]]
-* [[User Acceptance Considerations]]
-* [[Production Considerations]]
 
 ## Build Cmdlets Reference
 * [[Build Helper Cmdlets]]
