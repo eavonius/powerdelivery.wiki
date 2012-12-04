@@ -8,4 +8,4 @@
 
 * PowerShell cmdlets that [[perform typical build activities|build-activity-cmdlets]].
 
-* A build process template for TFS that allows you to kickoff powerdelivery builds.
+* A build process template for TFS that triggers builds.
