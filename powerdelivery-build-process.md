@@ -1,1 +1,4 @@
-The build looks for a .csv file named after the environment you set using the TFS build properties, or in the case where you are running off of your local computer, the "Environment" argument to the script. If no argument is provided, this defaults to "Local". All the name/value pairs in the CSV file are loaded and then made available to your script.
+1. If on TFS, the TFS server calls your build script passing [[parameters needed|build script parameters]]
+
+2. The build loads the [[environment configuration|environment configuration]] for the environment this run of the build is targeting.
+
