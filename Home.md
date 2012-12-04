@@ -14,7 +14,8 @@ PowerDelivery is a Microsoft Team Foundation Server build template and Windows P
 * Read the [[matrix of build actions|Build Action Matrix]] to understand when PowerShell statements in your build get called.
 
 ## Using PowerDelivery
-* [[Running Builds]]
+* [[Building Locally]]
+* [[Building on TFS]]
 * [[User Acceptance Testing]]
 * [[Deploying to Production]]
 
