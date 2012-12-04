@@ -1,4 +1,4 @@
-PowerDelivery is a Microsoft Team Foundation Server build template and Windows PowerShell framework for Continuous Delivery.
+PowerDelivery is framework that uses Microsoft Team Foundation Server and Windows PowerShell for Continuous Delivery.
 
 ## At a glance
 * Start by reading [[A background of the project|Background]]
