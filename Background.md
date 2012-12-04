@@ -38,4 +38,4 @@ This project tries to help you meet the following principles in Continuous Deliv
 * Automated deployment - Lock your environments down from operations personnel and use scripting to make modifications to them instead.
 * Quality gate - Don't allow builds to go into production until a tester marks one as accepted.
 * SOX compliance - Prevent production builds from being deployed by the same team as those who developed it (if necessary).
-* Traceability - Know exactly which TFS changeset was used to compile any binary.
+* Traceability - Know exactly which TFS changeset was used to compile any binary, and what changes were made to the environment as part of any deployment.
