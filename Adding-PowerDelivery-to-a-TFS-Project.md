@@ -7,3 +7,17 @@ The syntax of this utility is:
 ``````````````````````````````````````````````````
 .\NewProject.ps1 -name "My Project" -templateName "WebSite" -tfsCollectionUri "http://your-tfsserver/tfs" -tfsProjectName "My Project"
 ``````````````````````````````````````````````````
+
+### Parameters
+
+#### -name
+Required. The name of your new build.
+
+#### -templateName
+Optional. The name of a directory within the "Templates" directory of wherever you extracted powerdelivery to. The default is "Blank".
+
+#### -tfsCollectionUri
+Required. The URI of the TFS collection to add powerdelivery to.
+
+#### -tfsProjectName
+Required. The TFS project to add powerdelivery to.
