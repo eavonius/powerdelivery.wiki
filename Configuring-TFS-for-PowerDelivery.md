@@ -11,6 +11,6 @@ Make the following modifications on the build agent:
 
 2. Download the latest version of powerdelivery from this site and extract it to a directory on your computer.
 
-3. Create a SQL 2008 or greater database somewhere that is accessible to your TFS server on the network. Run the included script to create the Releases table. PowerDelivery uses this table to keep track of builds that have progressed through their environments.
+3. Create a SQL 2008 or greater database on a server somewhere that is accessible to your TFS server on the network. A recommended name is "PipelineBuilds". Run the included script to create the Releases table in that database. PowerDelivery uses this table to keep track of builds that have progressed through their environments.
 
 4. Give database permissions to the SQL 2008 database you added the database in step 3 to the user account your TFS build agent service runs under. Do this by opening the services control panel applet and finding the service called "TFS Build Agent" and looking at the account it uses.
