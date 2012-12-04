@@ -1,5 +1,3 @@
-Describe how to setup the build server with PSAKE, open ports, and setup the pipeline database.
-
 PowerDelivery has only been tested currently on TFS 2010. Support for 2008 isn't planned but it should work with 2012 and I'd like to get it working with Azure hosted TFS as well.
 
 ### Modify the build agent
