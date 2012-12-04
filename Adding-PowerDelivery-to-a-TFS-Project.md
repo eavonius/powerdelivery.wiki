@@ -1,4 +1,4 @@
-You can easily enable a TFS project to use powerdelivery using the included New Project utility.
+You can easily enable a TFS project to use powerdelivery using the included New Project utility. This utility allows you to use a [[template|templates]] as a starting point, puts your new project in TFS source control, and creates TFS builds.
 
 This PowerShell script is [[NewProject.ps1|https://github.com/eavonius/powerdelivery/blob/master/NewProject.ps1]] located in the root directory you extracted powerdelivery to.
 
