@@ -7,7 +7,9 @@ Make the following modifications on the build agent:
 
 1. Open an administrative PowerShell module and run the following command:
 
+````````````````````````````````````
     Set-ExecutionPolicy RemoteSigned
+````````````````````````````````````
 
 2. Download the latest version of powerdelivery from this site and extract it to a directory on your computer.
 
