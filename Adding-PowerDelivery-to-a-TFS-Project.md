@@ -1,5 +1,3 @@
-Describe how to add the template, modules, build script, and environment configuration files to a TFS project.
-
 1. [[Download the latest version of powerdelivery|https://github.com/eavonius/powerdelivery/archive/master.zip]] and extract it into a directory on your computer.
 
 2. Add [[the included build process Template]] to the <pre>$/BuildProcessTemplates</pre> path in source control for a TFS project you've created that you want to use with powerdelivery.
