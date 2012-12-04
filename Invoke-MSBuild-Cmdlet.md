@@ -1,4 +1,4 @@
-The Invoke-MSBuild cmdlet is used to compile a MSBuild-compatible project or solution. You should use this over a direct call to msbuild.exe or existing cmdlets. This cmdlet will also update the version of any AssemblyInfo.cs (or AssemblyInfo.vb) files with the current build version and also report the status of the compilation back to TFS.
+The Invoke-MSBuild cmdlet is used to compile a MSBuild-compatible project or solution. You should use this over a direct call to msbuild.exe or existing cmdlets. This cmdlet will update the version of any AssemblyInfo.cs (or AssemblyInfo.vb) files with the current build version and also report the status of the compilation back to TFS.
 
 ## Invoke-MSBuild()
 ### Parameters
