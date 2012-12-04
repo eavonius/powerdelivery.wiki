@@ -6,10 +6,9 @@ In single computer installations of TFS this will be the same computer the TFS p
 Make the following modifications on the build agent:
 
 1. Open an administrative PowerShell module and run the following command:
-
-````````````````````````````````````
+    ````````````````````````````````````
     Set-ExecutionPolicy RemoteSigned
-````````````````````````````````````
+    ````````````````````````````````````
 
 2. Create a SQL 2008 or greater database on a server somewhere that is accessible to your TFS server on the network. A recommended name is "PipelineBuilds". Run [[the included script|https://github.com/eavonius/powerdelivery/blob/master/SQL/CreateReleasesTable.sql]] to create the Releases table in that database. PowerDelivery uses this table to keep track of builds that have progressed through their environments.
 
