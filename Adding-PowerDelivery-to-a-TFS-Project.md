@@ -32,4 +32,6 @@ Required. The URI of the TFS collection to add powerdelivery to.
 #### -tfsProjectName
 Required. The TFS project to add powerdelivery to.
 
+<hr>
+
 Next you'll want to read how to [[kickoff a build|Building on TFS]]
