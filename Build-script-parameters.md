@@ -1,0 +1,1 @@
+All powerdelivery build scripts have the same parameters. This page describes them all.
