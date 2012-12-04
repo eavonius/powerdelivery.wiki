@@ -5,7 +5,7 @@ This PowerShell script is [[NewProject.ps1|https://github.com/eavonius/powerdeli
 The syntax of this utility is:
 
 ``````````````````````````````````````````````````
-.\NewProject.ps1 -name "My Project" -templateName "WebSite" -tfsCollectionUri "http://your-tfsserver/tfs" -tfsProjectName "My Project"
+.\NewProject.ps1 -name "My Project" -tfsCollectionUri "http://your-tfsserver/tfs" -tfsProjectName "My Project"
 ``````````````````````````````````````````````````
 
 ### Parameters
