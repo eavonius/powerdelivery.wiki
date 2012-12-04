@@ -2,7 +2,7 @@
 
 2. Add [[the included build process template|https://github.com/eavonius/powerdelivery/blob/master/BuildProcessTemplates/PowerDeliveryTemplate.xaml]] to the *$/BuildProcessTemplates* path in source control for a TFS project you've created that you want to use with powerdelivery.
 
-3. Download a copy of the [[PSake PowerShell extension|https://github.com/psake/psake]] and place it into the PowerShellModules directory included with powerdelivery.
+3. Download a copy of the [[PSake PowerShell extension|https://github.com/psake/psake/archive/master.zip]] and place it into the PowerShellModules directory included with powerdelivery.
 
 4. Add the entire PowerShellModules directory included with powerdelivery (including PSake) to the root of the source control (e.g. as *$/PowerShellModules*) for the same TFS project from step 3.
 
