@@ -24,6 +24,7 @@ BuildDemoEnvironment.csv
 BuildCapacityTestEnvironment.csv
 BuildProductionEnvironment.csv
 ``````````````````````````````````````````````````
+Check out the [[templates page|templates]] for more about which to use.
 
 #### -tfsCollectionUri
 Required. The URI of the TFS collection to add powerdelivery to.
