@@ -1,4 +1,4 @@
-These are cmdlets you can call in your modules or build script when working with PowerDelivery.
+These are commonly used cmdlets you can call in your modules or build script when working with powerdelivery.
 
 ## Get-BuildOnServer()
 ### Returns
