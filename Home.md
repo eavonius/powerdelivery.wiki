@@ -10,7 +10,7 @@ PowerDelivery is a Microsoft Team Foundation Server build template and Windows P
 2. [[Add powerdelivery to a TFS project|Adding PowerDelivery to a TFS Project]]
 
 ## Writing Builds
-* Understand the [[PowerDelivery build process|PowerDelivery Build Process]] at a high level
+* Understand the [[powerdelivery build process|powerdelivery Build Process]] at a high level
 * Read the [[matrix of build actions|Build Action Matrix]] to understand when PowerShell statements in your build get called.
 
 ## Using PowerDelivery
