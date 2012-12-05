@@ -1,4 +1,4 @@
-The build looks for a file in the following format:
+Whenever a build runs, it looks for a file in the following format:
 
 ```````````````````````````
 [ScriptName][EnvironmentName]Environment.csv
