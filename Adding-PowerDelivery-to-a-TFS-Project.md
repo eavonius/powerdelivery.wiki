@@ -5,7 +5,7 @@ This PowerShell script is [[AddBuilds.ps1|https://github.com/eavonius/powerdeliv
 The syntax of this utility is:
 
 ``````````````````````````````````````````````````
-.\AddBuilds.ps1 -name "MyApp" -tfsCollectionUri "http://your-tfsserver/tfs" -tfsProjectName "My Project" -buildController "MyController"
+.\AddBuilds.ps1 -name "MyApp" -collection "http://your-tfsserver/tfs" -project "My Project" -controller "MyController"
 ``````````````````````````````````````````````````
 
 ### Parameters
@@ -13,7 +13,7 @@ The syntax of this utility is:
 #### -name
 Required. The name of your new build.
 
-#### -templateName
+#### -template
 Optional. The name of a directory within the "Templates" directory of wherever you extracted powerdelivery to. The default is "Blank". A template minimally must have the following files:
 ``````````````````````````````````````````````````
 Build.ps1
@@ -26,13 +26,13 @@ BuildProductionEnvironment.csv
 ``````````````````````````````````````````````````
 Check out the [[templates page|templates]] for more about which to use.
 
-#### -tfsCollectionUri
+#### -collection
 Required. The URI of the TFS collection to add powerdelivery to.
 
-#### -tfsProjectName
+#### -project
 Required. The TFS project to add powerdelivery to.
 
-#### -buildController
+#### -controller
 Required. The name of the TFS build controller the build should use.
 
 <hr>
