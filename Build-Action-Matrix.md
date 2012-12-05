@@ -7,7 +7,7 @@ which are called in each environment.
     <th>Function</th><th>Local</th><th>Commit</th><th>Demo</th><th>UAT</th><th>CapacityTest</th><th>Production</th>
   </tr>
   <tr>
-    <td>Compile</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>  
+    <td>Compile</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td>  
   </tr>
   <tr>
     <td>SetupEnvironment</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
