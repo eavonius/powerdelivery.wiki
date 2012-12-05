@@ -1,4 +1,4 @@
-Whenever a build runs, it looks for a file in the following format:
+Whenever a build runs, it looks for a file with a name that matches this pattern:
 
 ```````````````````````````
 [ScriptName][EnvironmentName]Environment.csv
