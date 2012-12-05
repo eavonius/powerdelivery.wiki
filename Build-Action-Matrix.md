@@ -4,7 +4,7 @@ which are called in each environment.
 
 <table>
   <tr>
-    <th>Function</th><th>[[Local|Local Environment Builds]]</th><th>Commit</th><th>Demo</th><th>Test</th><th>CapacityTest</th><th>Production</th>
+    <th>Function</th><th>[[Local|Local Environment Builds]]</th><th>[[Commit|Commit Environment Builds]]</th><th>[[Demo|Demo Environment Builds]]</th><th>[[Test|Test Environment Builds]]</th><th>[[CapacityTest|Capacity Test Environment Builds]]</th><th>[[Production|Production Environment Builds]]</th>
   </tr>
   <tr>
     <td>Compile</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td>  
