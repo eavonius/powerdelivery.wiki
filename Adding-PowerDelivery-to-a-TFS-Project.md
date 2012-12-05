@@ -1,11 +1,11 @@
-You can easily enable a TFS project to use powerdelivery using the included New Project utility. This utility allows you to use a [[template|templates]] as a starting point, puts your new project in TFS source control, and creates TFS [[builds targeting each environment|building on tfs]].
+You can easily enable a TFS project to use powerdelivery using the included AddBuilds utility. This utility allows you to use a [[template|templates]] as a starting point, puts your new project in TFS source control, and creates TFS [[builds targeting each environment|building on tfs]].
 
-This PowerShell script is [[NewProject.ps1|https://github.com/eavonius/powerdelivery/blob/master/NewProject.ps1]] located in the root directory you extracted powerdelivery to.
+This PowerShell script is [[AddBuilds.ps1|https://github.com/eavonius/powerdelivery/blob/master/AddBuilds.ps1]] located in the root directory you extracted powerdelivery to.
 
 The syntax of this utility is:
 
 ``````````````````````````````````````````````````
-.\NewProject.ps1 -name "MyApp" -tfsCollectionUri "http://your-tfsserver/tfs" -tfsProjectName "My Project"
+.\AddBuilds.ps1 -name "MyApp" -tfsCollectionUri "http://your-tfsserver/tfs" -tfsProjectName "My Project" -buildController "MyController"
 ``````````````````````````````````````````````````
 
 ### Parameters
@@ -31,6 +31,9 @@ Required. The URI of the TFS collection to add powerdelivery to.
 
 #### -tfsProjectName
 Required. The TFS project to add powerdelivery to.
+
+#### -buildController
+Required. The name of the TFS build controller the build should use.
 
 <hr>
 
