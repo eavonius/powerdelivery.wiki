@@ -21,4 +21,6 @@ PowerDelivery is framework that uses [[Microsoft Team Foundation Server|http://m
 ## PowerShell cmdlet reference
 * [[Build Helper Cmdlets]]
 * [[Invoke MSBuild Cmdlet]]
+* [[Remove Roundhouse Cmdlet]]
+* [[Publish Roundhouse Cmdlet]]
 * [[Publish SSAS Cmdlet]]
