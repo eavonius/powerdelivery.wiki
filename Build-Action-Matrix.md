@@ -35,4 +35,4 @@ In addition to the above functions, you may also add a function with the same na
 
 ### Optimized compilation
 
-When you are done compiling any code or other outputs from MSBuild projects, these files are copied to the drop location of the build wherever you configured it using the [[add builds utility|new project utility]]. This step only occurs during a local or commit build. In all other environments, the output files from a specific changeset are used that were already compiled and deployed in order from dev, to demo or test, and then production.
+When you are done compiling any code or other outputs from MSBuild projects, these files are copied to the drop location of the build wherever you configured it using the [[add builds utility|add powerdelivery to a tfs project]]. This step only occurs during a local or commit build. In all other environments, the output files from a specific changeset are used that were already compiled and deployed in order from dev, to demo or test, and then production.
