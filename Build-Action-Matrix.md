@@ -35,6 +35,6 @@ In addition to the above functions, you may also add a function with the same na
 
 ### Optimized compilation
 
-When you are done compiling any code or other outputs from projects using the [[Invoke MSBuild cmdlet]]  these files are copied to the drop location of the build. This step only occurs during a local or commit build. In all other environments, commit is skipped and the output files from the prior environment's changeset are used by the script. 
+If you use the [[Invoke MSBuild cmdlet]] inside your build script's Commit function, any output from built MSBuild projects is copied to the drop location of the TFS build. This step only occurs during a build that targets the "Local" or "Commit" environment. In builds that target all other environments, the Commit function is not called and powerdelivery copies files from the prior environment's changeset to the drop location for that build. 
 
-This allows deployment of reused binaries and deployment packages from the "Commit" environment to "Test", "CapacityTest", or "Demo"; and from "Test" to "Production" without recompiling them.
+You will want to use the Deploy method to publish to a web site for example, or to take a compiled set of database changes from another tool and actually apply them to the target environment. In a "Test" build you'll actually be deploying binaries that were compiled in a prior "Commit" build of the same changeset. Furthermore in "Production", you'll be deploying the same assets you already used in "Test" without recompiling them.
