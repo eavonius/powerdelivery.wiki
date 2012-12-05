@@ -32,3 +32,7 @@ which are called in each environment.
 ### Pre/Post functions
 
 In addition to the above functions, you may also add a function with the same name starting with "Pre" and "Post" as needed if you need something to happen before or after a step, but only when it occurs. For example you can add a **PreCompile** and/or **PostCompile** function to your script and these will get called before and after *Compile* respectively, but only when it applies in the matrix.
+
+### Optimized compilation
+
+When you are done compiling any code or other outputs from MSBuild projects, these files are copied to the drop location of the build wherever you configured it using the [[add builds utility|new project utility]]. This step only occurs during a local or commit build. In all other environments, the output files from a specific changeset are used that were already compiled and deployed in order from dev, to demo or test, and then production.
