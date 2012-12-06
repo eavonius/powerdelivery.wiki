@@ -14,5 +14,5 @@ Learn how the PowerShell framework works for writing your builds.
 ### [[Using powerdelivery]]
 How builds are promoted through a delivery pipeline on TFS.
 
-## [[PowerShell cmdlet reference]]
+### [[PowerShell cmdlet reference]]
 Commands you can use in your PowerShell script to work with delivering your software.
