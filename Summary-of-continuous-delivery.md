@@ -44,4 +44,4 @@ Only builds marked as accepted by the person responsible for accepting or reject
 
 ## How does powerdelivery help?
 
-It creates builds for each of your separate environments, and escalates builds from one to another preventing untested code from being released. I strongly suggest that you lock down the computers used for your environments from anyone but the build server account. This forces any changes needed to be made to be scripted instead of manually applied, and leads to extremely smooth releases of software. 
+It creates builds for each of your separate environments, and escalates builds from one environment to the next in a delivery pipeline to prevent untested code or environment changes from being released. Environment changes are one of the most costly and difficult problems to track down and often prevent an organization from rapidly releasing software. I strongly suggest that you lock down the computers used for your environments from anyone but the build server account. This forces any changes needed to be made to be scripted instead of manually applied, and leads to extremely smooth releases of software. 
