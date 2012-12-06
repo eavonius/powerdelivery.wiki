@@ -10,4 +10,4 @@
 
 * A build process template for TFS that triggers builds.
 
-* An [[Add Builds utility|Adding PowerDelivery to a TFS project]] that will add powerdelivery to your TFS project.
+* An [[Add Pipeline utility|Adding PowerDelivery to a TFS project]] that will add powerdelivery to your TFS project.
