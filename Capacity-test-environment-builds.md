@@ -1,3 +1,3 @@
 If you have a product that uses significant IT resources, you should procure a clone of the hardware you will be using for production and setup a capacity testing environment. Use tools like the Microsoft Load Testing Framework to create capacity tests that can run in this environment. 
 
-These tests simulate real loads on the hardware and measure whether certain cpu, memory, and network (for example) performance needs will meet capacity and fail the build if they do not.
+These tests simulate real loads on the hardware and measure whether certain cpu, memory, and network (for example) utilization of the target hardware running a build will meet capacity and fail the build if they do not.
