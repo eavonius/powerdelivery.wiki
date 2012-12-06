@@ -1,15 +1,15 @@
-You can easily enable a TFS project to use powerdelivery using the included AddBuilds utility. This utility allows you to use a [[template|templates]] as a starting point, puts your new project in TFS source control, and creates TFS [[builds targeting each environment|building on tfs]].
+You can easily enable a TFS project to use powerdelivery using the included **AddPipeline** utility. This utility allows you to use a [[template|templates]] as a starting point, and creates TFS [[builds targeting each environment|building on tfs]] with a PowerShell script for you to automate deployment.
 
-This PowerShell script is [[AddBuilds.ps1|https://github.com/eavonius/powerdelivery/blob/master/AddBuilds.ps1]] located in the root directory you extracted powerdelivery to.
+This PowerShell script is [[AddPipeline.ps1|https://github.com/eavonius/powerdelivery/blob/master/AddPipeline.ps1]] located in the root directory you extracted powerdelivery to.
 
 The syntax of this utility is:
 
 ``````````````````````````````````````````````````
-.\AddBuilds.ps1 -name "MyApp" 
-                -collection "http://your-tfsserver/tfs" 
-                -project "My Project" 
-                -controller "MyController" 
-                -dropFolder "\\SERVER\share"
+.\AddPipeline.ps1 -name "MyApp" 
+                  -collection "http://your-tfsserver/tfs" 
+                  -project "My Project" 
+                  -controller "MyController" 
+                  -dropFolder "\\SERVER\share"
 ``````````````````````````````````````````````````
 
 ### Parameters
