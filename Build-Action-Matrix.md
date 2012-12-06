@@ -21,7 +21,7 @@ you will write PowerShell statements in to do the automation. The matrix below s
     <td>TestUnits</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td>
   </tr>
   <tr>
-    <td>TestAcceptance</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td>
+    <td>TestAcceptance</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td>
   </tr>
   <tr>
     <td>TestCapacity</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td>
