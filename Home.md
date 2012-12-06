@@ -1,9 +1,9 @@
 PowerDelivery is framework that uses [[Microsoft Team Foundation Server|http://msdn.microsoft.com/en-us/vstudio/ff637362.aspx]] and [[Windows PowerShell|http://technet.microsoft.com/en-us/library/bb978526.aspx]] for [[Continuous Delivery|http://continuousdelivery.com/]].
 
 ## At a glance
-* Start by reading [[A background of the project|Background]]
-* Get a [[summary of continuous delivery|Summary of Continuous Delivery]] with powerdelivery
-* Get a quick overview of [[what's included|What's Included]]
+* A [[summary of continuous delivery|Summary of Continuous Delivery]] with powerdelivery
+* A [[background of the project|Background]]
+* [[What's included|What's Included]]
 
 ## Getting started
 1. [[Configure TFS for powerdelivery|Configuring TFS for PowerDelivery]]
