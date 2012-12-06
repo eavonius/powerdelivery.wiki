@@ -1,0 +1,3 @@
+A test build is triggered on demand and an existing build that's already made it past the commit environment must be selected. The [[compile function|Compile function]] is not called in your script but any packages or files that were generated as part of the commit build are available to be deployed.
+
+When a person responsible for accepting or rejecting the suitability of a test build for release finds it good to go, it can be marked as accepted. The build will then be available for a [[production build|Production environment builds]].
