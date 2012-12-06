@@ -24,7 +24,6 @@ Build.ps1
 BuildLocalEnvironment.csv
 BuildCommitEnvironment.csv
 BuildTestEnvironment.csv
-BuildDemoEnvironment.csv
 BuildCapacityTestEnvironment.csv
 BuildProductionEnvironment.csv
 ``````````````````````````````````````````````````
