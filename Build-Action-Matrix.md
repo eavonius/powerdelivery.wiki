@@ -7,10 +7,10 @@ which are called in each environment.
     <th>Function</th><th>[[Local|Local Environment Builds]]</th><th>[[Commit|Commit Environment Builds]]</th><th>[[Demo|Demo Environment Builds]]</th><th>[[Test|Test Environment Builds]]</th><th>[[CapacityTest|Capacity Test Environment Builds]]</th><th>[[Production|Production Environment Builds]]</th>
   </tr>
   <tr>
-    <td>Compile</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td>  
+    <td>[[Compile|Compile function]]</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td>  
   </tr>
   <tr>
-    <td>SetupEnvironment</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
+    <td>[[SetupEnvironment|SetupEnvironment function]]</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
   </tr>
   <tr>
     <td>TestEnvironment</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
