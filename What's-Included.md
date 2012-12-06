@@ -1,4 +1,4 @@
-* A [[new project utility|Adding PowerDelivery to a TFS project]] that will add powerdelivery to your TFS project.
+* An [[Add Builds utility|Adding PowerDelivery to a TFS project]] that will add powerdelivery to your TFS project.
 
 * [[Templates|templates]] with included build scripts that you can use as a starting point for your builds.
 
