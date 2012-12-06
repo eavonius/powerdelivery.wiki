@@ -1,6 +1,5 @@
 Depending on the environment the build is targeting, a sequence of functions in your build script are called that 
-you will write PowerShell statements in to do the automation. The matrix below shows the order of these functions and 
-which are called in each environment.
+you will write PowerShell statements in to do the automation. The matrix below shows the order of execution of these functions from top to bottom and which are called in each environment.
 
 <table>
   <tr>
