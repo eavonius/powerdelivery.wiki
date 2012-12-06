@@ -5,10 +5,7 @@ PowerDelivery is framework that uses [[Microsoft Team Foundation Server|http://m
 * [[Background of the project|Background]]
 * [[What's included|What's Included]]
 
-## Getting started
-1. [[Configure TFS for powerdelivery|Configuring TFS for PowerDelivery]]
-2. [[Pick a build template to use|Templates]]
-2. [[Add powerdelivery to a TFS project|Adding PowerDelivery to a TFS Project]]
+## [[Getting started]]
 
 ## Writing builds
 * Understand the [[powerdelivery build process|powerdelivery Build Process]] at a high level
