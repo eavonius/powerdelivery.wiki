@@ -3,7 +3,7 @@ you will write PowerShell statements in to do the automation. The matrix below s
 
 <table>
   <tr>
-    <th>Function</th><th>[[Local|Local Environment Builds]]</th><th>[[Commit|Commit Environment Builds]]</th><th>[[Demo|Demo Environment Builds]]</th><th>[[Test|Test Environment Builds]]</th><th>[[CapacityTest|Capacity Test Environment Builds]]</th><th>[[Production|Production Environment Builds]]</th>
+    <th>Function</th><th>[[Local|Local Environment Builds]]</th><th>[[Commit|Commit Environment Builds]]</th><th>[[Demo|Demo Environment Builds]]</th><th>[[Test|Test Environment Builds]]</th><th>[[Capacity Test|Capacity Test Environment Builds]]</th><th>[[Production|Production Environment Builds]]</th>
   </tr>
   <tr>
     <td>[[Compile|Compile function]]</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td>  
