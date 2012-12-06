@@ -2,7 +2,7 @@
 
 When you first decide you're going to try building something you come up with an acceptance criteria. Basically, this is what you will do to the software in front of the business to prove it does what you say it does. It needs to be a small unit of effort, and should describe how you would demo it after it's built. 
 
-Acceptance criteria for a web app:
+# Acceptance criteria for a web app:
 
 1. I will open the browser to www.someapp.com
 2. I will login with username "john" password "t3st@ccounT"
@@ -11,7 +11,7 @@ Acceptance criteria for a web app:
 4. I will click the "Test Account" link
 5. I should see $400 as the balance of the account.
 
-Acceptance criteria for a integration with another system.
+# Acceptance criteria for a integration with another system.
 
 1. I will open the application and click the "Orders" link
 2. I will click the "Create order" button
