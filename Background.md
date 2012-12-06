@@ -31,7 +31,7 @@ Acceptance criteria for a integration with another system.
 7. I will click the "Orders" link
 8. I should see an order for a product "Gloves" with quantity "1"
 
-Your job is to build this in two weeks and then show exactly what you described at the end of it.
+Your job is to build this in two weeks and then show exactly what you described at the end of it. In two weeks you'll evaluate what you've got and what's already been delivered in prior two week cycles and decide what to do next.
 
 ## Implementing acceptance criteria
 
