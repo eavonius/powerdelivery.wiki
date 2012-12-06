@@ -5,7 +5,11 @@ This PowerShell script is [[AddBuilds.ps1|https://github.com/eavonius/powerdeliv
 The syntax of this utility is:
 
 ``````````````````````````````````````````````````
-.\AddBuilds.ps1 -name "MyApp" -collection "http://your-tfsserver/tfs" -project "My Project" -controller "MyController"
+.\AddBuilds.ps1 -name "MyApp" `
+                -collection "http://your-tfsserver/tfs" `
+                -project "My Project" 
+                -controller "MyController" `
+                -dropFolder "\\SERVER\share"
 ``````````````````````````````````````````````````
 
 ### Parameters
@@ -34,6 +38,9 @@ Required. The TFS project to add powerdelivery to.
 
 #### -controller
 Required. The name of the TFS build controller the build should use.
+
+#### -dropFolder
+Required. The folder compiled assets should go into from the build.
 
 <hr>
 
