@@ -1,5 +1,3 @@
-* An [[Add Builds utility|Adding PowerDelivery to a TFS project]] that will add powerdelivery to your TFS project.
-
 * A framework for writing a simple PowerShell script that deploys your software into any environment.
 
 * [[Templates|templates]] with included build scripts that you can use as a starting point for your builds.
@@ -11,3 +9,5 @@
 * PowerShell cmdlets that [[perform typical build activities|build-activity-cmdlets]].
 
 * A build process template for TFS that triggers builds.
+
+* An [[Add Builds utility|Adding PowerDelivery to a TFS project]] that will add powerdelivery to your TFS project.
