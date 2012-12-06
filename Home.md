@@ -11,8 +11,8 @@ Get powerdelivery, configure TFS, and run the [[Add Pipeline utility|Adding powe
 ### [[Writing builds]]
 Learn how the PowerShell framework works for writing your builds.
 
-### [[Using powerdelivery]]
-How builds are promoted through a delivery pipeline on TFS.
+### [[Triggering builds]]
+How builds are run locally, or promoted through a delivery pipeline on TFS.
 
 ### [[PowerShell cmdlet reference]]
 Commands you can use in your PowerShell script to work with delivering your software.
