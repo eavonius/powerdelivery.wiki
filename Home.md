@@ -2,6 +2,7 @@ PowerDelivery is framework that uses [[Microsoft Team Foundation Server|http://m
 
 ## At a glance
 * Start by reading [[A background of the project|Background]]
+* A [[summary of continuous delivery|Summary of Continuous Delivery]] with powerdelivery
 * Get a quick overview of [[what's included|What's Included]]
 
 ## Getting started
