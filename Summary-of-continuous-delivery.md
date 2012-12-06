@@ -1,6 +1,6 @@
 ## Acceptance criteria
 
-When you first decide you're going to try building something you come up with an acceptance criteria. Basically, this is what you will do to the software in front of the business to prove it does what you say it does. It needs to be a small unit of effort, and should be able to be described using business terms. The easiest rule for this is you should be able to describe what you will demo after it's built. 
+When you first decide you're going to try building something you come up with an acceptance criteria. Basically, this is what you will do to the software in front of the business to prove it does what you say it does. It needs to be a small unit of effort, and should describe how you would demo it after it's built. 
 
 Acceptance criteria for a web app:
 
