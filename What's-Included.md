@@ -1,5 +1,7 @@
 * An [[Add Builds utility|Adding PowerDelivery to a TFS project]] that will add powerdelivery to your TFS project.
 
+* A framework for writing a simple PowerShell script that deploys your software into environments.
+
 * [[Templates|templates]] with included build scripts that you can use as a starting point for your builds.
 
 * A mechanism for storing [[environment configuration]] settings in .csv files. For instance, your local computer, development, test, and production environment probably use a different database.
