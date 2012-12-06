@@ -29,6 +29,8 @@ which are called in each environment.
   </tr>
 </table>
 
+All functions are optional and you may choose which to include in your build depending on what features you'd like your delivery pipeline to support.
+
 ### Pre/Post functions
 
 In addition to the above functions, you may also add a function with the same name starting with "Pre" and "Post" as needed if you need something to happen before or after a step, but only when it occurs. For example you can add a **PreCompile** and/or **PostCompile** function to your script and these will get called before and after *Compile* respectively, but only when it applies in the matrix.
