@@ -1,0 +1,1 @@
+A local build compiles and deploys the product on your computer. It also runs unit tests but doesn't automatically run longer acceptance tests. A developer may wish to run individual acceptance tests as they debug issues.
