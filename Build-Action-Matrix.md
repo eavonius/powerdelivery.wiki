@@ -29,7 +29,7 @@ which are called in each environment.
   </tr>
 </table>
 
-All functions are optional and you may choose which to include in your build depending on what features you'd like your delivery pipeline to support.
+All functions are optional and you may choose which to include in your build script depending on what features you'd like your delivery pipeline to support.
 
 ### Pre/Post functions
 
