@@ -5,10 +5,10 @@ This PowerShell script is [[AddBuilds.ps1|https://github.com/eavonius/powerdeliv
 The syntax of this utility is:
 
 ``````````````````````````````````````````````````
-.\AddBuilds.ps1 -name "MyApp" `
-                -collection "http://your-tfsserver/tfs" `
+.\AddBuilds.ps1 -name "MyApp" 
+                -collection "http://your-tfsserver/tfs" 
                 -project "My Project" 
-                -controller "MyController" `
+                -controller "MyController" 
                 -dropFolder "\\SERVER\share"
 ``````````````````````````````````````````````````
 
