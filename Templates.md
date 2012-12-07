@@ -6,5 +6,5 @@ Includes the minimum files needed to create a build.
 #### [[ASP.NET Web Site|https://github.com/eavonius/powerdelivery/tree/master/Templates/ASP.NET%20Web%20Site/Build.ps1]]
 Compiles an ASP.NET solution and can deploy it to each environment.
 
-#### [[RoundhousE Database|https://github.com/eavonius/powerdelivery/tree/master/templates/RoundhousE%20Database/Build.ps1]]
+#### [[RoundhousE Database|https://github.com/eavonius/powerdelivery/tree/master/Templates/RoundhousE%20Database/Build.ps1]]
 Deploys a SQL server database using the [[RoundhousE|https://github.com/chucknorris/roundhouse/wiki]] database migration tool.
