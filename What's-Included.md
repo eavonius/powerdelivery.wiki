@@ -1,4 +1,4 @@
-* A framework for writing a simple PowerShell script that deploys your software into any environment.
+* A framework for writing a single PowerShell script that deploys your software into multiple environments.
 
 * [[Templates|templates]] with included build scripts that you can use as a starting point for your builds.
 
