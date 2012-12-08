@@ -1,6 +1,6 @@
 This page describes the process of a build for a single environment (Local, Commit, Test, CapacityTest, or Production).
 
-1. If on TFS, the TFS server calls your build script passing it [[some parameters|build script parameters]].
+1. If on TFS, the TFS server calls your build script passing it [[some parameters|build script parameters]]. If you run the script locally, it sets defaults for these parameters.
 
 2. As one of the parameters, the build determines the target environment and loads [[configuration for the environment|environment configuration]] used by the build script. This configuration is a .csv file that contains name/value pairs of settings specific to the environment.
 
@@ -14,7 +14,7 @@ This page describes the process of a build for a single environment (Local, Comm
 
 7. [[SetupEnvironment|SetupEnvironment method]] is invoked next for all builds and should be used to modify the environment your code runs in. This includes configuration files, web server settings, operating system patches, and anything you need to stand up the environment needed to run.
 
-8. Just after SetupEnvironment (the last function that gets invoked), powerdelivery changes the current working directory of the build to the drop folder. The [[Deploy|Deploy function]] is called and you then deploy the assets there to their target environment. Any files you need available to you must be copied here during Compile. The [[Build Action Cmdlets|Build Action Cmdlets]] that come with powerdelivery do this for you automatically.
+8. Just after SetupEnvironment (the last function that gets invoked), powerdelivery changes the current working directory of the build to the drop folder. Then [[Deploy|Deploy function]] is called and you then deploy the assets there to their target environment. Any files you need available to you must be copied here during Compile. The [[Build Action Cmdlets|Build Action Cmdlets]] that come with powerdelivery do this for you automatically.
 
 9. Next [[TestEnvironment|TestEnvironment function]] is invoked and should be used to smoke screen what you've deployed. You can ping servers, run unit tests that make sure the environment configuration is right, or whatever else you need to increase the confidence that following the build, the environment is setup right.
 
