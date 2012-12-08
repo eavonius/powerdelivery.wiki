@@ -1,4 +1,4 @@
-Your build script must always include the following parameters (which all the templates do for you):
+Your build script must always include the following parameters (which all the templates do for you). You should never set these parameters when running the build locally on your computer.
 
 ```````````````````````
 Param (
