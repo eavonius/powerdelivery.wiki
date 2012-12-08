@@ -5,13 +5,13 @@ PowerDelivery is framework that uses [[Microsoft Team Foundation Server|http://m
 * [[Background of the project|Background]]
 * [[What's included|What's Included]]
 
-### [[Getting started]]
+## [[Getting started]]
 Get powerdelivery, configure TFS, and run the [[Add Pipeline utility|Adding powerdelivery to a TFS project]]
 
-### [[Writing builds]]
+## [[Writing builds]]
 How to write your PowerShell script that delivers your products.
 
-### [[Triggering builds]]
+## [[Triggering builds]]
 How builds are run locally, or promoted through a delivery pipeline on TFS.
 
 ### [[PowerShell cmdlet reference]]
