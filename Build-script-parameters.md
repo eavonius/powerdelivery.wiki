@@ -23,3 +23,24 @@ Copy any files you need available to you in the [[Deploy|Deploy function]] funct
 
 #### $changeSet
 The changeset of the TFS build. You can access this value in modules or your main script via the [[Get-BuildChangeSet|Build Helper Cmdlets]] cmdlet.
+
+#### $requestedBy
+The username of the account that queued the build on TFS, or your local account when running the script locally.
+
+#### $teamProject
+The name of the TFS project this build script is contained within.
+
+#### $workspaceName
+The name of the temporary copy (workspace) of source code available to your build script. If you need to perform version control operations in your build, call the [[Get-BuildWorkspace|Build Helper Cmdlets]] cmdlet.
+
+#### $environment
+One of the following - "Local", "Commit", "Test", "CapacityTest", or "Production". Never set this value directly when running locally.
+
+#### $buildUri
+The URI of this instance of the build. Useful if you need to use the TFS API in your script to modify details of the build for any reason.
+
+#### $collectionUri
+The URI of the TFS server hosting the project containing your build script. 
+
+#### $promotedChangeset
+Optional on "Local" or "Commit" environment builds. Must be the changeset of an existing successful "Commit" build for "Test" or "CapacityTest" builds. Must be the changeset of an existing successful "Test" build that has been marked as accepted in "Production" builds.
