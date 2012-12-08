@@ -2,4 +2,4 @@
 
 ##### Read the [[matrix of build actions|Build Action Matrix]] to understand when PowerShell statements in your build get called.
 
-##### Understand how [[environment configuration]] is managed for your build.
+##### See how [[environment configuration]] is managed for your build.
