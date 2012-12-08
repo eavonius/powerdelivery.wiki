@@ -12,22 +12,22 @@ you will write PowerShell statements in to do the automation. The matrix below s
     <td>[[Compile|Compile function]]</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td>  
   </tr>
   <tr>
-    <td>TestUnits</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td>
+    <td>[[TestUnits|TestUnits function]]</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td>
   </tr>
   <tr>
     <td>[[SetupEnvironment|SetupEnvironment function]]</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
   </tr>
   <tr>
-    <td>Deploy</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
+    <td>[[Deploy|Deploy function]]</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
   </tr>
   <tr>
-    <td>TestEnvironment</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
+    <td>[[TestEnvironment|TestEnvironment function]]</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
   </tr>
   <tr>
-    <td>TestAcceptance</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td>
+    <td>[[TestAcceptance|TestAcceptance function]]</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td>
   </tr>
   <tr>
-    <td>TestCapacity</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td>
+    <td>[[TestCapacity|TestCapacity function]]</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>No</td>
   </tr>
 </table>
 
