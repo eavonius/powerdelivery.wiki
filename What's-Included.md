@@ -8,6 +8,6 @@
 
 * PowerShell cmdlets that [[perform typical build activities|build-activity-cmdlets]].
 
-* A build process template for TFS that triggers builds.
+* A build process template for Microsoft Team Foundation Server that triggers your script.
 
 * An [[Add Pipeline utility|Adding PowerDelivery to a TFS project]] that will add powerdelivery to your TFS project.
