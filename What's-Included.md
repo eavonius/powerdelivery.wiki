@@ -10,4 +10,4 @@
 
 * A build process template for Microsoft Team Foundation Server that triggers your script.
 
-* An [[Add Pipeline utility|Adding PowerDelivery to a TFS project]] that will add powerdelivery to your TFS project.
+* An [[Add Pipeline utility|Adding PowerDelivery to a TFS project]] that will add powerdelivery to your Microsoft Team Foundation Server project.
