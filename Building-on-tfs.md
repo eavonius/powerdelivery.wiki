@@ -1,4 +1,4 @@
-For each powerdelivery pipeline you create with the [[add pipeline utility|adding powerdelivery to a tfs project]] there are 4 builds created on TFS.
+For each powerdelivery pipeline you create with the [[Add Pipeline utility|adding powerdelivery to a tfs project]] there are 4 builds created on TFS.
 
 ### Queue a Commit build
 1. Right click the build in TFS explorer (or use the TFS portal web site) and select "Queue build". 
