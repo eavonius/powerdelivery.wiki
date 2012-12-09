@@ -1,4 +1,4 @@
-This page describes the process of a build for a single environment (Local, Commit, Test, CapacityTest, or Production).
+This page describes the process of a powerdelivery script when it is run targeting a single environment (Local, Commit, Test, CapacityTest, or Production).
 
 1. If you queued your build on Team Foundation Server, the server starts your build script passing it [[some parameters|build script parameters]]. If you run the script locally, it sets defaults for these parameters.
 
