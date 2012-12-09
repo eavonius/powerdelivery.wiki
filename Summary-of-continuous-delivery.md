@@ -47,3 +47,5 @@ Only builds marked as accepted by the person responsible for accepting or reject
 It lets you write a simple PowerShell script to use the tools you already know for deployment and reuse it across multiple separate environments. It only allows you to promote builds to production that have already passed tests in development and been approved, preventing untested code or environment changes from being released to users. 
 
 Environment changes are one of the most costly and difficult problems to track down and often prevent an organization from rapidly releasing software. Continuous delivery encourages you to lock down the computers  used for your environments from anyone but the build server. This forces any changes needed to be made to be done with PowerShell instead of manually applied, and leads to extremely smooth releases of software. 
+
+To do this requires you to enlist someone from the operations team in your IT organization (if you need to) to be part of 2 week sprints so they can plan any PowerShell work to modify the infrastructure as needed to support the features developers are working on.
