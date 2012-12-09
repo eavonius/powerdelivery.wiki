@@ -2,7 +2,7 @@ PowerDelivery is a deployment framework that helps you [[continuously deliver|ht
 
 # At a glance
 * [[Background of the project|Background]]
-* [[Workflow of powerdelivery releases]]
+* [[Diagram of release workflow|Workflow of powerdelivery releases]]
 * [[Summary of continuous delivery|Summary of Continuous Delivery]] with powerdelivery
 * [[What's included|What's Included]]
 
