@@ -11,7 +11,7 @@ Param (
   $environment,
   $buildUri,
   $collectionUri,
-  $promotedChangeset
+  $priorBuild
 )
 ```````````````````````
 
@@ -42,5 +42,5 @@ The URI of this instance of the build. Useful if you need to use the TFS API in 
 #### $collectionUri
 The URI of the TFS server hosting the project containing your build script. 
 
-#### $promotedChangeset
-Optional on "Local" or "Commit" environment builds. Must be the changeset of an existing successful "Commit" build for "Test" or "CapacityTest" builds. Must be the changeset of an existing successful "Test" build that has been marked as accepted in "Production" builds.
+#### $priorBuild
+Must be the build number of an existing successful "Commit" build for "Test" or "CapacityTest" builds. Must be the build number of an existing successful "Test" build that has been marked as accepted in "Production" builds.
