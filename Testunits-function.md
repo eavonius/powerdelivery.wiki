@@ -1,0 +1,15 @@
+Here you should run any automated unit test commands such as MSTest.exe. If you do use MSTest, you can associate your test run with a project you compiled using the [[Invoke-MSBuild|Invoke MSBuild cmdlet]] cmdlet.
+
+`````````````````````````````````````````
+function TestUnits() {
+  mstest /testmetadata:"MyProject/MyTests.vsmdi" `
+         /resultsfile:"MyProject/Results.trx" `
+         /testlist:"My Tests" `
+         /teamproject:"$(Get-BuildProject)" `
+         /publish:"$(Get-BuildCollection)" `
+         /flavor:Debug `
+         /platform:AnyCPU `
+         /publishbuild:"$(Get-BuildId)" `
+         /publishresultsfile:"MyProject/Results.trx" `
+}
+`````````````````````````````````````````
