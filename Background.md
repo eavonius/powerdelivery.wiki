@@ -22,7 +22,7 @@ MSBuild, or understanding the difficult Windows Workflow engine that TFS leverag
 as possible you will be setting up and tearing down software and hardware infrastructure needed by your environments 
 as well as doing typical build activities (compiling, database changes) and most IT operations personnel are more 
 familar with PowerShell than C# code or Windows Workflow foundation as it is similar in use to bash shell scripting 
-and the Windows Scripting host.
+and batch files.
 
 Key Continuous Delivery Principles
 ----------------------------------
