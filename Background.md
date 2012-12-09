@@ -32,7 +32,7 @@ This project tries to help you meet the following principles in Continuous Deliv
 #### Centralized configuration
 Keep your environment specific settings in .csv files.
 
-#### Automated deployment
+#### Environment change management
 Lock your environments down from operations personnel and use scripting to make modifications to them instead.
 
 #### Quality gate
