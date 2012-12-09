@@ -8,11 +8,11 @@ function TestUnits() {
   mstest /testmetadata:"MyProject/MyTests.vsmdi" `
          /resultsfile:"MyProject/Results.trx" `
          /testlist:"My Tests" `
-         /teamproject:"$(Get-BuildProject)" `
-         /publish:"$(Get-BuildCollection)" `
+         /teamproject:"$(Get-BuildTeamProject)" `
+         /publish:"$(Get-BuildCollectionUri)" `
          /flavor:Debug `
          /platform:AnyCPU `
-         /publishbuild:"$(Get-BuildId)" `
+         /publishbuild:"$(Get-BuildUri)" `
          /publishresultsfile:"MyProject/Results.trx" `
 }
 `````````````````````````````````````````
