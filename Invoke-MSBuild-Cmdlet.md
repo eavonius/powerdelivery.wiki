@@ -1,4 +1,10 @@
-The Invoke-MSBuild cmdlet is used to compile a MSBuild-compatible project or solution. You should always use this cmdlet instead of a direct call to msbuild.exe or existing cmdlets you may have found online when working with powerdelivery. This cmdlet will update the version of any AssemblyInfo.cs (or AssemblyInfo.vb) files with the current build version and also report the status of the compilation back to TFS.
+The Invoke-MSBuild cmdlet is used to compile a MSBuild-compatible project or solution. You should always use this cmdlet instead of a direct call to msbuild.exe or existing cmdlets you may have found online when working with powerdelivery. 
+
+This cmdlet provides the following essential continuous delivery features:
+
+1. Updates the version of any AssemblyInfo.cs (or AssemblyInfo.vb) files with the current build version.
+2. Reports the status of the compilation back to TFS to be viewed in the summary window.
+3. Deploys output from compiled projects into the drop location of the build. This is required to allow assets to be promoted from your Commit, to Test, and then Production environment.
 
 ## Invoke-MSBuild
 ### Parameters
