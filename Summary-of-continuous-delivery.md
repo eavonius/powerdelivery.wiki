@@ -44,4 +44,6 @@ Only builds marked as accepted by the person responsible for accepting or reject
 
 ## How does powerdelivery help?
 
-It creates builds for each of your separate environments, and escalates builds from one environment to the next in a delivery pipeline to prevent untested code or environment changes from being released. Environment changes are one of the most costly and difficult problems to track down and often prevent an organization from rapidly releasing software. I strongly suggest that you lock down the computers used for your environments from anyone but the build server account. This forces any changes needed to be made to be scripted instead of manually applied, and leads to extremely smooth releases of software. 
+It lets you write a simple PowerShell script to use the tools you already know for deployment and reuse it across multiple separate environments. It only allows you to promote builds to production that have already passed tests in development and been approved, preventing untested code or environment changes from being released to users. 
+
+Environment changes are one of the most costly and difficult problems to track down and often prevent an organization from rapidly releasing software. Continuous delivery encourages you to lock down the computers  used for your environments from anyone but the build server. This forces any changes needed to be made to be done with PowerShell instead of manually applied, and leads to extremely smooth releases of software. 
