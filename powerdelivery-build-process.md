@@ -21,5 +21,3 @@ This page describes the process of a build for a single environment (Local, Comm
 10. [[TestAcceptance|TestAcceptance function]] is where you should run any automated acceptance tests you write. Microsoft Coded UI, Cucumber, capybara, or whatever you like can be used here. The main thing to keep in mind to distinguish these from unit tests is that acceptance tests prove what you agreed you'd build during the sprint was delivered, and they usually need the system deployed to work.
 
 11. [[TestCapacity|TestCapacity function]] is the last function to get called, and it will only do so on a build targeting the [[CapacityTest environment|Capacity test environment builds]].
-
-12. If the build succeeded without error, a row is written to the releases database to keep track of what the current build is in each environment.
