@@ -1,4 +1,6 @@
-You can enable a Microsoft Team Foundation Server project to use powerdelivery in under a minute using the included **AddPipeline** utility. This utility allows you to select from one of several included [[templates|templates]] as a starting point, and creates [[builds targeting each environment|building on tfs]] on Team Foundation Server with a PowerShell script for you to automate deployment. This provides you with a delivery pipeline for one or more software products.
+You can enable a Microsoft Team Foundation Server project to use powerdelivery in under a minute using the included **AddPipeline** utility. This utility allows you to select from one of several included [[templates|templates]] as a starting point, and creates [[builds targeting each environment|building on tfs]] on Team Foundation Server with a PowerShell script for you to automate deployment. 
+
+You can run the script multiple times to create a delivery pipeline for each of your software products.
 
 This PowerShell script is [[AddPipeline.ps1|https://github.com/eavonius/powerdelivery/blob/master/AddPipeline.ps1]] located in the root directory you extracted powerdelivery to.
 
