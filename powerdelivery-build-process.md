@@ -1,6 +1,6 @@
 This page describes the process of a build for a single environment (Local, Commit, Test, CapacityTest, or Production).
 
-1. If on TFS, the TFS server calls your build script passing it [[some parameters|build script parameters]]. If you run the script locally, it sets defaults for these parameters.
+1. If you queued your build on Team Foundation Server, the server starts your build script passing it [[some parameters|build script parameters]]. If you run the script locally, it sets defaults for these parameters.
 
 2. As one of the parameters, the build determines the target environment and loads [[configuration for the environment|environment configuration]] used by the build script. This configuration is a .csv file that contains name/value pairs of settings specific to the environment.
 
