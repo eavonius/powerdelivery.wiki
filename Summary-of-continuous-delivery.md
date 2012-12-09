@@ -28,9 +28,9 @@ Your job is to build this in two weeks and then show exactly what you described 
 
 ## Implementing acceptance criteria
 
-When you make changes to whatever software you're building, you might first work on it in a development environment. This environment gets changed frequently and is used by developers. It could be on a virtual machine, a dedicated computer, or hosted in the cloud - but it's private to the development team. It hosts a web site, BI data mart, or maybe a SharePoint site for example (anything you can script with PowerShell). 
+When you make changes to whatever software you're building, you might first work on it in a development environment. This environment gets changed frequently and is used by developers. It could be on a virtual machine, a dedicated computer, or hosted in the cloud - but it's private to the development team. It will host a copy of the software you are developing - a web site, BI data mart, or maybe a SharePoint site for example (anything you can script with PowerShell, really). 
 
-People make changes, and Microsoft Team Foundation Server (TFS) runs a "build". This build is a PowerShell script you write using this open source project that puts your product out onto this environment to consume internally. If you are focused on meeting the acceptance criteria, you will soon arrive at the point where you can demonstrate it and feel that particular "build" is a candidate for release.
+Your developers check in changes to source control, and Microsoft Team Foundation Server (TFS) runs a "build". This build is a PowerShell script you write using this open source project that puts your product out onto this environment to consume internally. If you are focused on meeting the acceptance criteria, you will soon arrive at the point where you can demonstrate it and feel that particular "build" is a candidate for release.
 
 ## Promoting to test
 
