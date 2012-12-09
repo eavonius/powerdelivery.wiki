@@ -1,8 +1,8 @@
 PowerDelivery is a deployment framework that helps you [[continuously deliver|http://continuousdelivery.com/]] software to your customers using [[Microsoft Team Foundation Server|http://msdn.microsoft.com/en-us/vstudio/ff637362.aspx]] and [[Windows PowerShell|http://technet.microsoft.com/en-us/library/bb978526.aspx]].
 
 # At a glance
-* [[Summary of continuous delivery|Summary of Continuous Delivery]] with powerdelivery
 * [[Background of the project|Background]]
+* [[Summary of continuous delivery|Summary of Continuous Delivery]] with powerdelivery
 * [[What's included|What's Included]]
 
 ## [[Getting started]]
