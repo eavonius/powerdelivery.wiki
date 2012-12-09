@@ -1,6 +1,9 @@
-Here you should run any automated unit test commands such as MSTest.exe. If you do use MSTest, you can associate your test run with a project you compiled using the [[Invoke-MSBuild|Invoke MSBuild cmdlet]] cmdlet.
+Here you should run any automated unit test commands such as MSTest.exe. If you do use MSTest, you can associate your test run with a project you compiled using the [[Invoke-MSBuild|Invoke MSBuild cmdlet]] cmdlet as is demonstrated below.
 
 `````````````````````````````````````````
+function Compile() {
+  Invoke-MSBuild -project "MyProject/MyProject.sln" -outdir "MyProject"
+}
 function TestUnits() {
   mstest /testmetadata:"MyProject/MyTests.vsmdi" `
          /resultsfile:"MyProject/Results.trx" `
