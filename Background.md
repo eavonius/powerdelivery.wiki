@@ -1,11 +1,8 @@
-This page provides a background on the PowerDelivery project.
+In 2011 I was working at a large client who had a hard time releasing software. Their IT operations staff did all the deployment activities to production and so those servers were configured completely different than the ones the development team was using.
 
-What is Continuous Delivery?
------------
+People would forget to make changes when doing a production deployment that were in development, and vice versa. It was a mess. Around that time, I read the book on [[Continuous Delivery|http://continuousdelivery.com]] from Jez Humble and found the solution. It talks about using a **Delivery Pipeline** to promote builds through the environments your code runs in so that changes don't get out of synch with each other. There's many benefits and techniques to Continuous Delivery other than that, and many of them rely on having a team that follows SCRUM to release in sprints.
 
-Continuous Delivery is a set of practices to reduce the time it takes to go from an idea to getting it into users' hands. Get the book from Jez Humble at http://continuousdelivery.com/. To implement Continuous Delivery requires following the practices outlined in the book and adopting them to your technology stack of choice. 
-
-This project provides several assets that make it easy to start doing Continous Delivery now using Microsoft Team Foundation Server (TFS) to trigger builds and Windows PowerShell to author them.
+I loved the concepts in the book and wanted to start using them on my own projects. I work for Catapult Systems, a Microsoft Gold Partner as a consultant and our primary platform for builds is Team Foundation Server. Unfortunately TFS gives you an easy way to compile a project with test gates to one environment, but doesn't give you much for coordinating the promotion of builds from one environment to the next like you'd need for a Delivery Pipeline. So I built this one.
 
 Why Windows PowerShell?
 -----------------------
