@@ -15,7 +15,7 @@ Continous Delivery build platform. I highly recommend you read Jez Humble's book
 about why it makes sense to author your builds in a scripting language. This information will come in handy as you run 
 across folks who may be confused as to why you wouldn't just do it all within TFS build itself and need to educate them.
 
-I'll summarize what's in the book to highlight the most important benefits. First, if you just use TFS to do builds, 
+I'll summarize what's in the book to highlight the most important benefits. First, if your automated build relies wholly on TFS, 
 you can't run a build on your computer that does everything that the server can. Second, if you want to really tap into 
 automation you will be modifying the build's behavior greatly and that requires recompilation of code in the case of 
 MSBuild, or understanding the difficult Windows Workflow engine that TFS leverages. Finally, to really automate as much 
