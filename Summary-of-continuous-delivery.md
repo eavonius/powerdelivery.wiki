@@ -2,7 +2,7 @@ This page summarizes how a team works to continuously deliver software using pow
 
 ## Acceptance criteria
 
-When you first decide you're going to try building something you come up with an acceptance criteria. Basically, this is what you will do to the software in front of the business to prove it does what you say it does. It needs to be a small unit of effort, and should describe how you would demo it after it's built. Don't worry about covering the edge cases - you can do that in the next two weeks.
+When you first decide you're going to try building something you come up with an acceptance criteria. Basically, this is what you will do to the software in front of the business to prove it does what you say it does. It needs to be a small unit of effort, and should describe how you would demo it after it's built. This in the Agile/SCRUM methodologies is known as your sprint backlog. Don't worry about covering every edge case just what you can get fully tested and deployed to production in two weeks. You add more cases in the next sprint.
 
 ### Acceptance criteria for a web app:
 
