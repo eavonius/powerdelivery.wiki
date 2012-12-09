@@ -2,9 +2,9 @@ PowerDelivery is a deployment framework that helps you [[continuously deliver|ht
 
 # At a glance
 * [[Background of the project|Background]]
+* [[Delivery workflow diagram|Workflow of powerdelivery releases]]
 * [[Summary of continuous delivery|Summary of Continuous Delivery]] with powerdelivery
 * [[What's included|What's Included]]
-* [[Delivery workflow diagram|Workflow of powerdelivery releases]]
 
 ## [[Getting started]]
 Get powerdelivery, configure TFS, and run the [[Add Pipeline utility|Adding powerdelivery to a TFS project]]
