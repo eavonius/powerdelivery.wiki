@@ -24,7 +24,7 @@ When you first decide you're going to try building something you come up with an
 7. I will click the "Orders" link
 8. I should see an order for a product "Gloves" with quantity "1"
 
-Your job is to build this in two weeks and then show exactly what you described at the end of it. In two weeks you'll evaluate what you've got and what's already been delivered in prior two week cycles and decide what to do next.
+Your job is to build this in two weeks and then show exactly what you described at the end of it. In two weeks you'll evaluate what you've got and decide what to do next.
 
 ## Implementing acceptance criteria
 
