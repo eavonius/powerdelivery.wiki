@@ -12,7 +12,7 @@ function TestUnits() {
          /publish:"$(Get-BuildCollectionUri)" `
          /flavor:Debug `
          /platform:AnyCPU `
-         /publishbuild:"$(Get-BuildNumber)" `
+         /publishbuild:"$(Get-BuildName)" `
          /publishresultsfile:"MyProject/Results.trx" `
 }
 `````````````````````````````````````````
