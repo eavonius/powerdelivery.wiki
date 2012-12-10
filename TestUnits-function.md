@@ -5,14 +5,16 @@ function Compile() {
   Invoke-MSBuild -project "MyProject/MyProject.sln" -outdir "MyProject"
 }
 function TestUnits() {
-  mstest /testmetadata:"MyProject/MyTests.vsmdi" `
-         /resultsfile:"MyProject/Results.trx" `
-         /testlist:"My Tests" `
-         /teamproject:"$(Get-BuildTeamProject)" `
-         /publish:"$(Get-BuildCollectionUri)" `
-         /flavor:Debug `
-         /platform:AnyCPU `
-         /publishbuild:"$(Get-BuildName)" `
-         /publishresultsfile:"MyProject/Results.trx" `
+  Exec {
+    mstest /testmetadata:"MyProject/MyTests.vsmdi" `
+           /resultsfile:"MyProject/Results.trx" `
+           /testlist:"My Tests" `
+           /teamproject:"$(Get-BuildTeamProject)" `
+           /publish:"$(Get-BuildCollectionUri)" `
+           /flavor:Debug `
+           /platform:AnyCPU `
+           /publishbuild:"$(Get-BuildName)" `
+           /publishresultsfile:"MyProject/Results.trx" `
+  }
 }
 `````````````````````````````````````````
