@@ -2,7 +2,7 @@ Here you should run any automated unit test commands such as MSTest.exe. If you 
 
 `````````````````````````````````````````
 function Compile() {
-  Invoke-MSBuild -project "MyProject/MyProject.sln" -outdir "MyProject"
+  Invoke-MSBuild -project "MyProject/MyProject.sln" -outdir "MyProject" -flavor "Debug" -buildConfiguration "x64"
 }
 function TestUnits() {
   Exec {
