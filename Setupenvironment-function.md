@@ -5,6 +5,15 @@ You can initialize a node on your network (server or VM) using msinstaller, syst
 Make all your other modifications in this function.
 
 ```````````````````````````````````````````````
+function Initialize() {
+  $global:myEnvVarValue = Get-BuildSetting -Name "MyEnvVarValue"
+  $global:myServer = Get-BuildSetting -Name "MyServer"
+}
 function SetupEnvironment() {
+  $setMyEnvVar = @"
+    [Environment]::SetEnvironmentVariable('MyEnvVar', '$myEnvVarValue', 'Machine');
+    `$ENV:MyEnvVar = '$myEnvVarValue'
+"@
+    Invoke-EnvironmentCommand -server $myServer -command $setMyEnvVar 
 }
 ```````````````````````````````````````````````
