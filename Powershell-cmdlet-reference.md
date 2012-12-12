@@ -1,5 +1,7 @@
 * [[Build Helper Cmdlets]]
+* [[Invoke Environment Command Cmdlet]]
 * [[Invoke MSBuild Cmdlet]]
-* [[Remove Roundhouse Cmdlet]]
 * [[Publish Roundhouse Cmdlet]]
 * [[Publish SSAS Cmdlet]]
+* [[Remove Roundhouse Cmdlet]]
+* [[Set SSAS Connection Cmdlet]]
