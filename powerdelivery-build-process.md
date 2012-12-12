@@ -6,7 +6,7 @@ This page describes the process of a powerdelivery script when it is run targeti
 
 3. The build then begins to call functions in the order described in the [[build action matrix]].
 
-4. First [[Initialize|Initialize method]] is called, where you can use the [[Get-BuildSetting|Build Helper Cmdlets]] function to get the values for your environment and store them as global variables.
+4. First [[Initialize|Initialize function]] is called, where you can use the [[Get-BuildSetting|Build Helper Cmdlets]] function to get the values for your environment and store them as global variables.
 
 5. Next, if running a Local or Commit build, the [[Compile|Compile function]] function is called. Here you should run any compilers and copy their output to the drop location for the build. You can get this path using the [[Get-BuildDropLocation|Build Helper Cmdlets]] cmdlet.
 
