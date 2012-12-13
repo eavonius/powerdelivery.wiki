@@ -6,14 +6,14 @@ PowerDelivery is a deployment framework that helps you [[continuously deliver|ht
 * [[Summary of continuous delivery|Summary of Continuous Delivery]] with powerdelivery
 * [[What's included|What's Included]]
 
-## [[Getting started]]
+# [[Getting started]]
 Get powerdelivery, configure TFS, and run the [[Add Pipeline utility|Adding powerdelivery to a TFS project]]
 
-## [[Writing builds]]
+# [[Writing builds]]
 Learn how to write the simple PowerShell script that delivers your products.
 
-## [[Triggering builds]]
+# [[Triggering builds]]
 How builds are run locally, or promoted through a delivery pipeline on Team Foundation Server.
 
-### [[PowerShell cmdlet reference]]
+## [[PowerShell cmdlet reference]]
 Commands you can use in your PowerShell script.
