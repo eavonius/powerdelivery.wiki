@@ -2,15 +2,16 @@ This function is only called on Commit or Local builds. You should run any tools
 
 Any files you need to do deployment that are part of your source, but not output as part of MSBuild or other compiles, must be copied to the drop location.
 
-For example, in the script below, any files output from the "MyProject" solution after compilation (like .dll, .exe, or other files) will be available in the "MyProject" subdirectory of the drop location for deployment.
+For example, in the script below, any files output from the "MyProject" solution after compilation (like .dll, .exe, or other files) are copied to the the "Bin\MyProject" subdirectory of the drop location for deployment.
 
 ``````````````````````````````````````
 function Initialize() {
   $currentDirectory = Get-Location
   $dropLocation = Get-BuildDropLocation
+  $projectDir = Join-Path -Path $currentDirectory -ChildPath "MyProject"
 }
 function Compile() {
-  $projectDir = Join-Path -Path $currentDirectory -ChildPath "MyProject"
-  Invoke-MSBuild -project "$projectDir\MyProject.sln" -outdir "MyProject"
+  Invoke-MSBuild -project "$projectDir\MyProject.sln"
+  copy "$projectDir\MyProject\bin\Debug\MyProject.dll" "$dropLocation\Bin\MyProject"
 }
 ``````````````````````````````````````
