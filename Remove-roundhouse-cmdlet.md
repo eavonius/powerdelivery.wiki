@@ -19,7 +19,7 @@ You should copy them in Compile to here:
 
 where DropLocation above is the result of the [[Get-BuildDropLocation|Build Helper Cmdlets]] function.
 
-Call Remove-Roundhouse only in the [[Deploy|Deploy function]] function.
+Call Remove-Roundhouse only in the [[Deploy|Deploy function]] function. You should only run it when the environment of the build is "Local" or "Commit".
 
 ## Publish-Roundhouse
 ### Parameters
