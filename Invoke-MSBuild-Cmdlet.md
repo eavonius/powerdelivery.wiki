@@ -4,14 +4,11 @@ This cmdlet provides the following essential continuous delivery features:
 
 1. Updates the version of any AssemblyInfo.cs (or AssemblyInfo.vb) files with the current build version.
 2. Reports the status of the compilation back to TFS to be viewed in the summary window.
-3. Deploys output from compiled projects into the drop location of the build. This is required to allow assets to be promoted from your Commit, to Test, and then Production environment.
 
 ## Invoke-MSBuild
 ### Parameters
 #### $projectFile
 string - A relative path at or below the script directory that contains an MSBuild project or solution to compile.
-#### $outDir (optional)
-string - A relative path into which compiled assets should be placed that are generated during the build. These assets will be copied to the drop location of the build if the compilation is successful. The default value is the root of the drop location.
 #### $properties (optional)
 hash - A PowerShell hash containing name/value pairs to set as MSBuild properties.
 #### $toolsVersion (optional)
