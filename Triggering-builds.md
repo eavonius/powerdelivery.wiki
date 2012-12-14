@@ -1,3 +1,3 @@
-## [[Building Locally]]
+# [[Building Locally]]
 
-## [[Building on TFS]]
+# [[Building on TFS]]
