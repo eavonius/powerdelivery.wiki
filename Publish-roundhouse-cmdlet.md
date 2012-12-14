@@ -25,5 +25,5 @@ Call Publish-Roundhouse only in the [[Deploy|Deploy function]] function.
 ### Parameters
 #### server
 string - The name of the SQL server to run scripts against.
-#### databaseName
-string - The name of the database to run Roundhouse on.
+#### database
+string - The name of the database to run RoundhousE on. Must match the name of a subdirectory of "Databases" in the drop location of the build.
