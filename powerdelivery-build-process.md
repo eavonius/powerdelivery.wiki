@@ -4,7 +4,7 @@ This page describes the process of a powerdelivery script when it is run targeti
 
 2. As one of the parameters, the build determines the target environment and loads [[configuration for the environment|environment configuration]] used by the build script. This configuration is a .csv file that contains name/value pairs of settings specific to the environment.
 
-3. The build then begins to call functions in the order described in the [[build action matrix]].
+3. The build then begins to call functions in the order described in the [[environment function matrix]].
 
 4. First [[Initialize|Initialize function]] is called, where you can use the [[Get-BuildSetting|Build Helper Cmdlets]] function to get the values for your environment and store them as global variables.
 
