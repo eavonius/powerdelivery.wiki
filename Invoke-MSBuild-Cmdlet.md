@@ -18,7 +18,7 @@ string - A relative path at or below the script directory that contains an MSBui
 hash - Optional. A PowerShell hash containing name/value pairs to set as MSBuild properties.
 #### toolsVersion
 string - Optional. The version of MSBuild to run ("2.0", "3.5", "4.0", etc.). The default is "4.0".
-#### $verbosity
+#### verbosity
 string - Optional. The verbosity of this MSBuild compilation. The default is "m".
 #### buildConfiguration
 string - Optional. The build configuration ("Debug", "Release" etc.) of this MSBuild complation. The default is "Debug".
