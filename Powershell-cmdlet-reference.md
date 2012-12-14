@@ -9,10 +9,12 @@
 
 ### SQL Server
 [[Start SqlJobs Cmdlet]]
+
 [[Stop SqlJobs Cmdlet]]
 
 ### RoundhousE
 [[Publish Roundhouse Cmdlet]]
+
 [[Remove Roundhouse Cmdlet]]
 
 ### SQL Integration Services
@@ -20,4 +22,5 @@
 
 ### SQL Analysis Services
 [[Publish SSAS Cmdlet]]
+
 [[Set SSAS Connection Cmdlet]]
