@@ -17,3 +17,9 @@ function SetupEnvironment() {
     Invoke-EnvironmentCommand -server $myServer -command $setMyEnvVar 
 }
 ```````````````````````````````````````````````
+
+### Common things to do in this function
+
+#### Set environment variables
+#### Give permissions to users
+#### Install OS software components
