@@ -9,9 +9,9 @@ Invoke-EnvironmentCommand -server "MyServer" -command "$(whoami)"
 
 ## Invoke-EnvironmentCommand
 ### Parameters
-#### $server
+#### server
 string - The computer to run the command on.
-#### $command
+#### command
 string - The command to execute.
 
 ## Requirements
