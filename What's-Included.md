@@ -4,9 +4,7 @@
 
 * A mechanism for storing [[environment configuration]] settings in .csv files. For instance, your local computer, development, test, and production environment probably use a different database.
 
-* PowerShell cmdlets that [[help with writing builds|build-helper-cmdlets]].
-
-* PowerShell cmdlets that [[perform typical build activities|build-activity-cmdlets]].
+* PowerShell cmdlets that [[help with writing builds|powershell cmdlet reference]].
 
 * Build process templates for Microsoft Team Foundation Server that trigger your script.
 
