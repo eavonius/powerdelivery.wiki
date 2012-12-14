@@ -7,3 +7,5 @@
 * [[Publish SSAS Cmdlet]]
 * [[Remove Roundhouse Cmdlet]]
 * [[Set SSAS Connection Cmdlet]]
+* [[Start SqlJobs Cmdlet]]
+* [[Stop SqlJobs Cmdlet]]
