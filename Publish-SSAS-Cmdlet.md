@@ -18,5 +18,5 @@ string - The .asdatabase file to deploy.
 #### $version
 string - Optional. The version of SQL to use. Default is "11.0"
 
-### Requirements
+## Requirements
 The Analysis Services Deployment utility must be installed on the server to deploy to and allow remote PowerShell connections from the build server.
