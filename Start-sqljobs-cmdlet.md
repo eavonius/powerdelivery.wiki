@@ -7,7 +7,7 @@ Start-SqlJobs -serverName "MyServer" -jobs "Purchasing*"
 
 ## Start-SqlJobs
 ### Parameters
-#### $serverName
+#### serverName
 string - The SQL server name of the SQL instance to start jobs on.
-#### $jobs
+#### jobs
 string - The name of the job(s) to start. You can use wildcards or a single name.
