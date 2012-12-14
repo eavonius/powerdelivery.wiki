@@ -4,20 +4,20 @@ Before you call the cmdlet, copy the .asdatabase from the drop location of your 
 
 ### Example
 ````````````````
-Publish-SSAS $computer "MyServer" `
-             $tabularServer "MyServer\INSTANCE" `
-             $asDatabase "MyProject\bin\Debug\MyModel.asdatabase"
+Publish-SSAS -computer      "MyServer" `
+             -tabularServer "MyServer\INSTANCE" `
+             -asDatabase    "MyProject\bin\Debug\MyModel.asdatabase"
 ````````````````
 
 ## Publish-SSAS
 ### Parameters
-#### $computer
+#### computer
 string - The computer running SSAS.
-#### $tabularServer
+#### tabularServer
 string - The server name of the SSAS instance.
-#### $asDatabase
+#### asDatabase
 string - The .asdatabase file to deploy. Is a path local to the SSAS server.
-#### $version
+#### version
 string - Optional. The version of SQL to use. Default is "11.0"
 
 ## Requirements
