@@ -14,7 +14,7 @@ This page describes the process of a powerdelivery script when it is run targeti
 
 7. [[SetupEnvironment|SetupEnvironment function]] is invoked next for all builds and should be used to modify the environment your code runs in. This includes configuration files, web server settings, operating system patches, and anything you need to stand up the environment needed to run.
 
-8. When [[Deploy|Deploy function]] is called and you then deploy the assets there to their target environment using files in the build location. Any files you need available to you must be copied here during Compile.
+8. When [[Deploy|Deploy function]] is called and you should deploy the assets in the drop location to their target environment. Any files you need available to you must be copied here during Compile.
 
 9. Next [[TestEnvironment|TestEnvironment function]] is invoked and should be used to smoke screen what you've deployed. You can ping servers, run unit tests that make sure the environment configuration is right, or whatever else you need to increase the confidence that following the build, the environment is setup right.
 
