@@ -1,4 +1,4 @@
-The Publish-Roundhouse cmdlet can start one or more sql jobs who's name(s) match the pattern provided. 
+The Publish-Roundhouse cmdlet will run migration scripts on a database using the [[RoundhousE|https://github.com/chucknorris/roundhouse/wiki]] database migration tool. 
 
 ### Example
 ````````````````
