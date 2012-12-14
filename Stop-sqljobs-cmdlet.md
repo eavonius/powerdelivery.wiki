@@ -9,7 +9,7 @@ Stop-SqlJobs -serverName "MyServer" -jobs "Purchasing*"
 
 ## Stop-SqlJobs
 ### Parameters
-#### $serverName
+#### serverName
 string - The SQL server name of the SQL instance to stop jobs on.
-#### $jobs
+#### jobs
 string - The name of the job(s) to stop. You can use wildcards or a single name.
