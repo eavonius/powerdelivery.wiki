@@ -42,7 +42,7 @@ string - The URI of this specific build run.
 
 ## Get-BuildSetting
 ### Parameters
-#### $name
+#### name
 string - The name of a setting in the .csv file for the current build's target environment.
 ### Returns
 string - The value that matches the requested setting
