@@ -12,19 +12,19 @@ Invoke-MSBuild -projectFile "MyProject/MySolution.sln"
 
 ## Invoke-MSBuild
 ### Parameters
-#### $projectFile
+#### projectFile
 string - A relative path at or below the script directory that contains an MSBuild project or solution to compile.
-#### $properties
+#### properties
 hash - Optional. A PowerShell hash containing name/value pairs to set as MSBuild properties.
-#### $toolsVersion
+#### toolsVersion
 string - Optional. The version of MSBuild to run ("2.0", "3.5", "4.0", etc.). The default is "4.0".
 #### $verbosity
 string - Optional. The verbosity of this MSBuild compilation. The default is "m".
-#### $buildConfiguration
+#### buildConfiguration
 string - Optional. The build configuration ("Debug", "Release" etc.) of this MSBuild complation. The default is "Debug".
-#### $flavor
+#### flavor
 string - Optional. The platform configuration (x86, x64 etc.) of this MSBuild complation. The default is "x86".
-#### $ignoreProjectExtensions
+#### ignoreProjectExtensions
 string - Optional. A semicolon-delimited list of project extensions (".smproj;.csproj" etc.) of projects in the solution to not compile.
-#### $dotNetVersion
+#### dotNetVersion
 string - Optional. The .NET version to use for compilation. Defaults to the version specified in the project file(s) being built.
