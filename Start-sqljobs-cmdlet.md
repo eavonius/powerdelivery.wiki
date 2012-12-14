@@ -1,4 +1,4 @@
-The Start SqlJobs cmdlet can start one or more sql jobs who's name(s) match the pattern provided. 
+The Start-SqlJobs cmdlet can start one or more sql jobs who's name(s) match the pattern provided. 
 
 ## Start-SqlJobs
 ### Parameters
