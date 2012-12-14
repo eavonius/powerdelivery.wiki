@@ -1,5 +1,10 @@
 The Start-SqlJobs cmdlet can start one or more sql jobs who's name(s) match the pattern provided. 
 
+### Example
+````````````````
+Start-SqlJobs -serverName "MyServer" -jobs "Purchasing*"
+````````````````
+
 ## Start-SqlJobs
 ### Parameters
 #### $serverName
