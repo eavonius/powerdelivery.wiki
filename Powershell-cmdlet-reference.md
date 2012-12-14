@@ -1,6 +1,7 @@
 * [[Build Helper Cmdlets]]
 * [[Invoke Environment Command Cmdlet]]
 * [[Invoke MSBuild Cmdlet]]
+* [[Invoke SSAS Cmdlet]]
 * [[Map If UNC Cmdlet]]
 * [[Publish Roundhouse Cmdlet]]
 * [[Publish SSAS Cmdlet]]
