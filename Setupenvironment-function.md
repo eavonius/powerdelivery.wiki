@@ -20,6 +20,6 @@ function SetupEnvironment() {
 
 ### Common things to do in this function
 
-#### Set environment variables
-#### Give permissions to users
-#### Install OS software components
+* Set environment variables
+* Give permissions to users
+* Install OS software components
