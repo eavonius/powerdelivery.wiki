@@ -1,11 +1,19 @@
 * [[Build Helper Cmdlets]]
 * [[Invoke Environment Command Cmdlet]]
-* [[Invoke MSBuild Cmdlet]]
-* [[Invoke SSAS Cmdlet]]
 * [[Map If UNC Cmdlet]]
-* [[Publish Roundhouse Cmdlet]]
-* [[Publish SSAS Cmdlet]]
-* [[Remove Roundhouse Cmdlet]]
-* [[Set SSAS Connection Cmdlet]]
+
+### Compilers
+* [[Invoke MSBuild Cmdlet]]
+
+### SQL Server
 * [[Start SqlJobs Cmdlet]]
 * [[Stop SqlJobs Cmdlet]]
+
+### RoundhousE
+* [[Publish Roundhouse Cmdlet]]
+* [[Remove Roundhouse Cmdlet]]
+
+### SQL Analysis Services
+* [[Publish SSAS Cmdlet]]
+* [[Set SSAS Connection Cmdlet]]
+* [[Invoke SSAS Cmdlet]]
