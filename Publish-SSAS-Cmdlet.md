@@ -1,5 +1,7 @@
 The Publish-SSAS cmdlet will deploy a SQL analysis services .asdatabase file to a server. 
 
+You should copy the .asdatabase from the drop location of your build to a UNC share on the SSAS server prior to running this command. Use a path to the .asdatabase that is local on the SSAS server.
+
 ### Example
 ````````````````
 Publish-SSAS $computer "MyServer" `
