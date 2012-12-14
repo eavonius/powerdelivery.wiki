@@ -15,5 +15,5 @@ Learn how to write the simple PowerShell script that delivers your products.
 ## [[Triggering builds]]
 How builds are run locally, or promoted through a delivery pipeline on Team Foundation Server.
 
-## [[PowerShell cmdlet reference]]
+### [[PowerShell cmdlet reference]]
 Commands you can use in your PowerShell script.
