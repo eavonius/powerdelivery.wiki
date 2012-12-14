@@ -18,7 +18,7 @@
 [[Remove Roundhouse Cmdlet]]
 
 ### SQL Integration Services
-[[Invoke-SSIS]]
+[[Invoke SSIS]]
 
 ### SQL Analysis Services
 [[Publish SSAS Cmdlet]]
