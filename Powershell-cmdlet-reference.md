@@ -1,3 +1,5 @@
+Since powerdelivery is really just a thin framework over PowerShell, you can use any cmdlets you like. Here are a few that are included with powerdelivery that are especially helpful when writing builds that target multiple environments.
+
 [[Build Helper Cmdlets]]
 
 [[Invoke Environment Command Cmdlet]]
