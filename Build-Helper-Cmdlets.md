@@ -4,6 +4,10 @@ These are commonly used cmdlets you can call in your modules or build script whe
 ### Returns
 boolean - Whether or not the build is occurring on TFS or a local computer.
 
+## Get-BuildName
+### Returns
+string - The name of this run of the build as shown in TFS.
+
 ## Get-BuildAppVersion
 ### Returns
 string - The version of the application with the 4th segment being the TFS changeset number.
