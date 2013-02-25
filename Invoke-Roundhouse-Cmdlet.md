@@ -26,4 +26,10 @@ where DropLocation above is the result of the [[Get-BuildDropLocation|Build Help
 #### server
 string - The name of the SQL server to run scripts against.
 #### database
-string - The name of the database to run RoundhousE on. Must match the name of a subdirectory of "Databases" in the drop location of the build.
+string - The name of the database to run scripts against.
+#### scriptsDir
+string - Path to the directory containing Roundhouse migration scripts to run. Should be a subdirectory of your build's drop location.
+#### restorePath
+string - Optional. Path to a .mdf file (backup) of a database file to restore. Until you have a database in production don't specify this property in your build. Once you have a database in production, if you specify the path to your latest production backup file, this be restored prior to running migration scripts. This allows you to test the changes exactly as they would be applied were the current build released to production.
+#### restoreOptions
+hash - Optional. A PowerShell hash (name/value pair array) of options to pass to the RESTORE T-SQL statement performed. Use this to specify for instance the .sql and .log file paths that should be used instead of the ones contained within the backup file.
