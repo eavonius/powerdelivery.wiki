@@ -7,7 +7,7 @@ This cmdlet provides the following essential continuous delivery features:
 
 #### Example
 ``````````
-Invoke-MSBuild -projectFile "MyProject/MySolution.sln"
+Invoke-MSBuild -projectFile MyProject/MySolution.sln 
 ``````````
 
 ## Invoke-MSBuild
@@ -23,9 +23,9 @@ string - Optional. The version of MSBuild to run ("2.0", "3.5", "4.0", etc.). Th
 #### verbosity
 string - Optional. The verbosity of this MSBuild compilation. The default is "m".
 #### buildConfiguration
-string - Optional. The build configuration ("Debug", "Release" etc.) of this MSBuild complation. The default is "Debug".
+string - Optional. The default is to use the same as the environment name. Create build configurations named "Commit", "Test", and "Production" with appropriate settings in your projects.
 #### flavor
-string - Optional. The platform configuration (x86, x64 etc.) of this MSBuild complation. The default is "x86".
+string - Optional. The platform configuration (x86, x64 etc.) of this MSBuild complation. The default is "AnyCPU".
 #### ignoreProjectExtensions
 string - Optional. A semicolon-delimited list of project extensions (".smproj;.csproj" etc.) of projects in the solution to not compile.
 #### dotNetVersion
