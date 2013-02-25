@@ -18,9 +18,9 @@ Since powerdelivery is really just a thin framework over PowerShell, you can use
 
 [[RoundhousE Cmdlet]]
 
-[[Publish Roundhouse Cmdlet (Deprecated)]]
+[[Publish Roundhouse Cmdlet (Deprecated)|Publish Roundhouse Cmdlet]]
 
-[[Remove Roundhouse Cmdlet (Deprecated)]]
+[[Remove Roundhouse Cmdlet (Deprecated)|Remove Roundhouse Cmdlet]]
 
 ### SQL Integration Services
 [[Invoke SSIS]]
