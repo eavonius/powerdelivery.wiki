@@ -2,7 +2,20 @@ The Invoke-Roundhouse cmdlet will run migration scripts on a database using the 
 
 ### Example
 ````````````````
-Invoke-Roundhouse -server "MyDBServer" -database "MyDatabaseName"
+function Init() {
+  
+  $dbServer = Get-BuildSetting 'DatabaseServer'
+  $dbName = Get-BuildSetting 'DatabaseName'
+}
+
+function Deploy() {
+
+  # Get the directory SQL is installed to on the database server
+  $dataDir = Invoke-EnvironmentCommand -computer $dbServer -command { HKLM::Software\Microsoft\SQLServer\Key:Value }
+  Invoke-Roundhouse -server $dbServer `
+                    -database $dbName `
+                    -restorePath "\\$dbServer\Backups\MyDatabase_$(Get-Time).mdf"
+                    -restoreOptions "MOVE 'MyDatabase' TO '$($dataDir)\$($dbName).mdf', MOVE 'MyDatabase_log' TO '$($dataDir)\$($dbName).ldf', REPLACE, RECOVERY"
 ````````````````
 
 In the [[Compile|Compile function]] function of your build, you should copy the directory containing your roundhouse scripts to a subdirectory of the drop location named "Databases". For example, if you had a database named "MyDatabase" you'd have the following directory in TFS with your scripts:
