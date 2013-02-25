@@ -1,4 +1,4 @@
-Since powerdelivery is really just a thin framework over PowerShell, you can use any cmdlets you like. Here are a few that are included with powerdelivery that are especially helpful when writing builds that target multiple environments.
+Since powerdelivery is really just a thin framework over PowerShell, you can use any cmdlets you like. The cmdlets included however are essential to most automation tasks and will greatly reduce the amount of script code you'll  need to write.
 
 [[Build Helper Cmdlets]]
 
