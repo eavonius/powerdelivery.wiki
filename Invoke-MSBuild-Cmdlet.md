@@ -14,6 +14,8 @@ Invoke-MSBuild -projectFile "MyProject/MySolution.sln"
 ### Parameters
 #### projectFile
 string - A relative path at or below the script directory that contains an MSBuild project or solution to compile.
+#### target
+string - Optional. The name of the MSBuild target to invoke in the project file. Defaults to the default target specified within the project file.
 #### properties
 hash - Optional. A PowerShell hash containing name/value pairs to set as MSBuild properties.
 #### toolsVersion
