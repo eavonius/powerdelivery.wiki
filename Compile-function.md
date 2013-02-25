@@ -16,6 +16,6 @@ function Initialize() {
 function Compile() {
   Invoke-MSBuild -project "$projectDir\MyProject.sln"
   mkdir -Force $binariesDropDir | Out-Null
-  copy "$projectDir\MyProject\bin\$environment\MyProject.dll" $binariesDropDir
+  copy "$projectDir\MyProject\bin\$environment\*.*" $binariesDropDir
 }
 ``````````````````````````````````````
