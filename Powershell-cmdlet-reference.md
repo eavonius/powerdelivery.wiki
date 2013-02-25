@@ -9,27 +9,16 @@ Since powerdelivery is really just a thin framework over PowerShell, you can use
 ### Compilers
 [[Invoke-MSBuild|Invoke MSBuild Cmdlet]]
 
-### RoundhousE
+### Databases
 
 [[Invoke-Roundhouse|Invoke Roundhouse Cmdlet]]
-
 [[Publish-Roundhouse (Deprecated)|Publish Roundhouse Cmdlet]]
-
 [[Remove-Roundhouse (Deprecated)|Remove Roundhouse Cmdlet]]
-
-### SQL Server Database
-
 [[Start-SqlJobs|Start SqlJobs Cmdlet]]
-
 [[Stop-SqlJobs|Stop SqlJobs Cmdlet]]
-
-### SQL Integration Services (SSIS)
 [[Invoke-SSIS|Invoke SSIS]]
-
-### SQL Analysis Services (SSAS)
 [[Publish-SSAS|Publish SSAS Cmdlet]]
-
-[[Set SSAS Connection Cmdlet]]
+[[Set-SSASConnection|Set SSAS Connection Cmdlet]]
 
 ### Testing
 
