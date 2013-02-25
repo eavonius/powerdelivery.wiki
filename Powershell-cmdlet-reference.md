@@ -15,9 +15,12 @@ Since powerdelivery is really just a thin framework over PowerShell, you can use
 [[Stop SqlJobs Cmdlet]]
 
 ### RoundhousE
-[[Publish Roundhouse Cmdlet]]
 
-[[Remove Roundhouse Cmdlet]]
+[[RoundhousE Cmdlet]]
+
+[[Publish Roundhouse Cmdlet (Deprecated)]]
+
+[[Remove Roundhouse Cmdlet (Deprecated)]]
 
 ### SQL Integration Services
 [[Invoke SSIS]]
