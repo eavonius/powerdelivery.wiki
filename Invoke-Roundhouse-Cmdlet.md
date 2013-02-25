@@ -26,14 +26,17 @@ function Init() {
   $global:databasesDir     = "$currentDirectory\Databases"
   $global:databasesDropDir = "$dropLocation\Databases"
 
-  # This is the directory where SQL is installed to on the database server
-  $dataDir = "C:\Program Files\Microsoft SQL Server\110\MSAS11.MSSQLSERVER\MSSQL\Data"
-
   # This is the path to the latest production backup on the database server. 
   # You can skip defining this variable and passing the restore parameters 
   # to the cmdlet until you have a build that's been promoted to production 
   # with a released initial database.
   $productionBackup = D:\Backups\MyDatabase_Latest.mdf
+
+  # This is the directory where SQL will restore your backup on the database 
+  # server. You can skip defining this variable and passing the restore 
+  # parameters to the cmdlet until you have a build that's been promoted 
+  # to production with a released initial database.
+  $dataDir = "C:\Program Files\Microsoft SQL Server\110\MSAS11.MSSQLSERVER\MSSQL\Data"
 }
 
 function Compile() {
