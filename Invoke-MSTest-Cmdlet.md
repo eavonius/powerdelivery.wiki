@@ -6,7 +6,7 @@ This cmdlet provides the following essential continuous delivery features:
 
 3. Reports the results of the test run back to TFS to be viewed in the build summary.
 
-**IMPORTANT**: You can call Invoke-MSTest in the [[TestUnits|TestUnits function]] or [[TestAcceptance function]] function.
+**IMPORTANT**: You can call Invoke-MSTest in the [[TestUnits|TestUnits function]] or [[TestAcceptance|TestAcceptance function]] function.
 
 #### Example
 ``````````
