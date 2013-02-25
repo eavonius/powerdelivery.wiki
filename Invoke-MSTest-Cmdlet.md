@@ -21,8 +21,8 @@ function Compile() {
   Invoke-MSBuild -projectFile MyTests\MyTests.csproj
 
   # Copy the .vsmdi and .testsettings files to the drop location
-  copy "*.vsmdi" $testsDropDir
-  copy "*.testsettings" $testsDropDir
+  copy *.vsmdi        $testsDropDir
+  copy *.testsettings $testsDropDir
 
   # Copy the compiled test assets to the drop location
   mkdir $testsDropDir | Out-Null
@@ -30,29 +30,22 @@ function Compile() {
 }
 
 function TestAcceptance() {
-  Invoke-MSTest -list 'MyTestList' `
-                -vsmdi "$testsDropDir\MyTests.vsmdi" `
-                -settings "$testsDropDir\TraceAndTestImpact.testsettings" 
+  Invoke-MSTest -list     MyTestList `
+                -results  AcceptanceTests\MyTests.Results.trx `
+                -vsmdi    AcceptanceTests\MyTests.vsmdi `
+                -settings AcceptanceTests\TraceAndTestImpact.testsettings
 }
 ``````````
 
-## Invoke-MSBuild
+## Invoke-MSTest
 ### Parameters
-#### projectFile
-string - A relative path at or below the script directory that contains an MSBuild project or solution to compile.
-#### target
-string - Optional. The name of the MSBuild target to invoke in the project file. Defaults to the default target specified within the project file.
-#### properties
-hash - Optional. A PowerShell hash containing name/value pairs to set as MSBuild properties.
-#### toolsVersion
-string - Optional. The version of MSBuild to run ("2.0", "3.5", "4.0", etc.). The default is "4.0".
-#### verbosity
-string - Optional. The verbosity of this MSBuild compilation. The default is "m".
-#### buildConfiguration
-string - Optional. The default is to use the same as the environment name. Create build configurations named "Commit", "Test", and "Production" with appropriate settings in your projects.
-#### flavor
-string - Optional. The platform configuration (x86, x64 etc.) of this MSBuild complation. The default is "AnyCPU".
-#### ignoreProjectExtensions
-string - Optional. A semicolon-delimited list of project extensions (".smproj;.csproj" etc.) of projects in the solution to not compile.
-#### dotNetVersion
-string - Optional. The .NET version to use for compilation. Defaults to the version specified in the project file(s) being built.
+#### list
+string - The name of a test list in the file specified by the **vsmdi** parameter. Tests in this list will be run.
+#### results
+string - A path relative to the drop location (retrieved via [[Get-BuildDropLocation|Build Helper Cmdlets]]) of a test run results file (.trx) to store results in.
+#### vsmdi
+string - A path relative to the drop location of the tests metadata (.vsmdi) file to use.
+#### settings
+string - A path relative to the drop location of the test settings (.testsettings) file to use.
+#### platform
+platform - Optional. The platform configuration (x86, x64 etc.) of this MSBuild complation. The default is "AnyCPU".
