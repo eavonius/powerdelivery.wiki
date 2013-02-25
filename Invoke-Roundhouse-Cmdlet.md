@@ -1,24 +1,5 @@
 The Invoke-Roundhouse cmdlet will run migration scripts on a database using the [[RoundhousE|https://github.com/chucknorris/roundhouse/wiki]] database migration tool. 
 
-### Example
-````````````````
-function Init() {
-  
-  $dbServer = Get-BuildSetting 'DatabaseServer'
-  $dbName = Get-BuildSetting 'DatabaseName'
-}
-
-function Deploy() {
-
-  # Get the directory SQL is installed to on the database server
-  $dataDir = "C:\Program Files\Microsoft SQL Server\110\MSAS11.MSSQLSERVER\MSSQL\Data"
-  Invoke-Roundhouse -server $dbServer `
-                    -database $dbName `
-                    -restorePath "\\$dbServer\Backups\MyDatabase_$(Get-Time).mdf"
-                    -restoreOptions "MOVE 'MyDatabase' TO '$($dataDir)\$($dbName).mdf', MOVE 'MyDatabase_log' TO '$($dataDir)\$($dbName).ldf', REPLACE, RECOVERY"
-}
-````````````````
-
 In the [[Compile|Compile function]] function of your build, you should copy the directory containing your roundhouse scripts to a subdirectory of the drop location named "Databases". For example, if you had a database named "MyDatabase" you'd have the following directory in TFS with your scripts:
 
 ```````
@@ -33,7 +14,26 @@ You should copy them in Compile to here:
 
 where DropLocation above is the result of the [[Get-BuildDropLocation|Build Helper Cmdlets]] function.
 
-* IMPORTANT: Call Invoke-Roundhouse only in the [[Deploy|Deploy function]] function.
+**IMPORTANT: Call Invoke-Roundhouse only in the [[Deploy|Deploy function]] function.**
+
+### Example
+````````````````
+function Init() {
+  
+  $dbServer = Get-BuildSetting 'DatabaseServer'
+  $dbName = Get-BuildSetting 'DatabaseName'
+}
+
+function Deploy() {
+
+  # This is the directory SQL is installed to on the database server
+  $dataDir = "C:\Program Files\Microsoft SQL Server\110\MSAS11.MSSQLSERVER\MSSQL\Data"
+  Invoke-Roundhouse -server $dbServer `
+                    -database $dbName `
+                    -restorePath "\\$dbServer\Backups\MyDatabase_$(Get-Time).mdf"
+                    -restoreOptions "MOVE 'MyDatabase' TO '$($dataDir)\$($dbName).mdf', MOVE 'MyDatabase_log' TO '$($dataDir)\$($dbName).ldf', REPLACE, RECOVERY"
+}
+````````````````
 
 ## Invoke-Roundhouse
 ### Parameters
