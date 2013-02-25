@@ -20,8 +20,8 @@ where DropLocation above is the result of the [[Get-BuildDropLocation|Build Help
 ````````````````
 function Init() {
   
-  $dbServer = Get-BuildSetting 'DatabaseServer'
-  $dbName = Get-BuildSetting 'DatabaseName'
+  $dbServer = Get-BuildSetting DatabaseServer
+  $dbName   = Get-BuildSetting DatabaseName
 }
 
 function Deploy() {
