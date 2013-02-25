@@ -48,4 +48,4 @@ string - A path relative to the drop location of the tests metadata (.vsmdi) fil
 #### settings
 string - A path relative to the drop location of the test settings (.testsettings) file to use.
 #### platform
-platform - Optional. The platform configuration (x86, x64 etc.) of this MSBuild complation. The default is "AnyCPU".
+platform - Optional. The platform configuration (x86, x64 etc.) of the project compiled using [[Invoke-MSBuild|Invoke MSBuild Cmdlet]] containing the tests that were run. The default is "AnyCPU".
