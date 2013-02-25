@@ -2,30 +2,30 @@ Since powerdelivery is really just a thin framework over PowerShell, you can use
 
 [[Build Helper Cmdlets]]
 
-[[Invoke Environment Command Cmdlet]]
+[[Invoke-EnvironmentCommand|Invoke Environment Command Cmdlet]]
 
-[[Map If UNC Cmdlet]]
+[[Map-IfUNC|Map If UNC Cmdlet]]
 
 ### Compilers
-[[Invoke MSBuild Cmdlet]]
+[[Invoke-MSBuild|Invoke MSBuild Cmdlet]]
 
 ### SQL Server
-[[Start SqlJobs Cmdlet]]
+[[Start-SqlJobs|Start SqlJobs Cmdlet]]
 
-[[Stop SqlJobs Cmdlet]]
+[[Stop-SqlJobs|Stop SqlJobs Cmdlet]]
 
 ### RoundhousE
 
-[[RoundhousE Cmdlet]]
+[[Invoke-Roundhouse|Invoke Roundhouse Cmdlet]]
 
-[[Publish Roundhouse Cmdlet (Deprecated)|Publish Roundhouse Cmdlet]]
+[[Publish-Roundhouse (Deprecated)|Publish Roundhouse Cmdlet]]
 
-[[Remove Roundhouse Cmdlet (Deprecated)|Remove Roundhouse Cmdlet]]
+[[Remove-Roundhouse (Deprecated)|Remove Roundhouse Cmdlet]]
 
 ### SQL Integration Services
-[[Invoke SSIS]]
+[[Invoke-SSIS|Invoke SSIS]]
 
 ### SQL Analysis Services
-[[Publish SSAS Cmdlet]]
+[[Publish-SSAS|Publish SSAS Cmdlet]]
 
 [[Set SSAS Connection Cmdlet]]
