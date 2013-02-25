@@ -8,10 +8,14 @@ For example, in the script below, any files output from the "MyProject" solution
 function Initialize() {
   $currentDirectory = Get-Location
   $dropLocation = Get-BuildDropLocation
-  $projectDir = Join-Path -Path $currentDirectory -ChildPath "MyProject"
+  $environment = Get-BuildEnvironment
+
+  $projectDir = Join-Path -Path $currentDirectory -ChildPath MyProject
+  $binariesDropDir = Join-Path -Path $dropLocation -ChildPath Binaries
 }
 function Compile() {
   Invoke-MSBuild -project "$projectDir\MyProject.sln"
-  copy "$projectDir\MyProject\bin\Debug\MyProject.dll" "$dropLocation\Bin\MyProject"
+  mkdir -Force $binariesDropDir | Out-Null
+  copy "$projectDir\MyProject\bin\$environment\MyProject.dll" $binariesDropDir
 }
 ``````````````````````````````````````
