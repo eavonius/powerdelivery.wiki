@@ -12,12 +12,19 @@ Since powerdelivery is really just a thin framework over PowerShell, you can use
 ### Databases
 
 [[Invoke-Roundhouse|Invoke Roundhouse Cmdlet]]
+
 [[Publish-Roundhouse (Deprecated)|Publish Roundhouse Cmdlet]]
+
 [[Remove-Roundhouse (Deprecated)|Remove Roundhouse Cmdlet]]
+
 [[Start-SqlJobs|Start SqlJobs Cmdlet]]
+
 [[Stop-SqlJobs|Stop SqlJobs Cmdlet]]
+
 [[Invoke-SSIS|Invoke SSIS]]
+
 [[Publish-SSAS|Publish SSAS Cmdlet]]
+
 [[Set-SSASConnection|Set SSAS Connection Cmdlet]]
 
 ### Testing
