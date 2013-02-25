@@ -22,15 +22,30 @@ function Init() {
   
   $dbServer = Get-BuildSetting DatabaseServer
   $dbName   = Get-BuildSetting DatabaseName
+
+  $global:databasesDir     = "$currentDirectory\Databases"
+  $global:databasesDropDir = "$dropLocation\Databases"
+
+  # This is the directory where SQL is installed to on the database server
+  $dataDir = "C:\Program Files\Microsoft SQL Server\110\MSAS11.MSSQLSERVER\MSSQL\Data"
+
+  # This is the path to the latest production backup on the database server. 
+  # You can skip defining this variable and passing the restore parameters 
+  # to the cmdlet until you have a build that's been promoted to production 
+  # with a released initial database.
+  $productionBackup = D:\Backups\MyDatabase_Latest.mdf
+}
+
+function Compile() {
+  copy -Recurse -Filter *.* $databasesDir $dropLocation
 }
 
 function Deploy() {
 
-  # This is the directory SQL is installed to on the database server
-  $dataDir = "C:\Program Files\Microsoft SQL Server\110\MSAS11.MSSQLSERVER\MSSQL\Data"
   Invoke-Roundhouse -server $dbServer `
                     -database $dbName `
-                    -restorePath D:\Backups\MyDatabase_Latest.mdf
+                    -scriptsDir "$databasesDropDir\MyDatabase"
+                    -restorePath $productionBackup
                     -restoreOptions "MOVE 'MyDatabase' TO '$($dataDir)\$($dbName).mdf', MOVE 'MyDatabase_log' TO '$($dataDir)\$($dbName).ldf', REPLACE, RECOVERY"
 }
 ````````````````
