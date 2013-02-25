@@ -1,15 +1,17 @@
 Since powerdelivery is really just a thin framework over PowerShell, you can use any cmdlets you like. The cmdlets included however are essential to most automation tasks and will greatly reduce the amount of script code you'll  need to write.
 
+### General
+
 [[Build Helper Cmdlets]]
 
 [[Invoke-EnvironmentCommand|Invoke Environment Command Cmdlet]]
 
 [[Mount-IfUNC|Mount If UNC Cmdlet]]
 
-### Compilers
+### Compiling
 [[Invoke-MSBuild|Invoke MSBuild Cmdlet]]
 
-### Databases
+### Data
 
 [[Invoke-Roundhouse|Invoke Roundhouse Cmdlet]]
 
