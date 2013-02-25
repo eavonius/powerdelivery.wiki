@@ -7,10 +7,10 @@ For example, in the script below, any files output from the "MyProject" solution
 ``````````````````````````````````````
 function Initialize() {
   $currentDirectory = Get-Location
-  $dropLocation = Get-BuildDropLocation
-  $environment = Get-BuildEnvironment
+  $dropLocation     = Get-BuildDropLocation
+  $environment      = Get-BuildEnvironment
 
-  $projectDir = Join-Path -Path $currentDirectory -ChildPath MyProject
+  $projectDir      = Join-Path -Path $currentDirectory -ChildPath MyProject
   $binariesDropDir = Join-Path -Path $dropLocation -ChildPath Binaries
 }
 function Compile() {
