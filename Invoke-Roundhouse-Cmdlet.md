@@ -30,7 +30,7 @@ function Deploy() {
   $dataDir = "C:\Program Files\Microsoft SQL Server\110\MSAS11.MSSQLSERVER\MSSQL\Data"
   Invoke-Roundhouse -server $dbServer `
                     -database $dbName `
-                    -restorePath "\\$dbServer\Backups\MyDatabase_$(Get-Time).mdf"
+                    -restorePath "D:\Backups\MyDatabase_$(Get-Time).mdf"
                     -restoreOptions "MOVE 'MyDatabase' TO '$($dataDir)\$($dbName).mdf', MOVE 'MyDatabase_log' TO '$($dataDir)\$($dbName).ldf', REPLACE, RECOVERY"
 }
 ````````````````
