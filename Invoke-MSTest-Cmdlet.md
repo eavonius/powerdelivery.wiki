@@ -21,8 +21,8 @@ function Compile() {
   Invoke-MSBuild -projectFile MyTests\MyTests.csproj
 
   # Copy the .vsmdi and .testsettings files to the drop location
-  copy *.vsmdi        $testsDropDir
-  copy *.testsettings $testsDropDir
+  copy MyTests.vsmdi $testsDropDir
+  copy TraceAndTestImpact.testsettings $testsDropDir
 
   # Copy the compiled test assets to the drop location
   mkdir $testsDropDir | Out-Null
