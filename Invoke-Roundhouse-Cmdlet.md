@@ -47,8 +47,8 @@ function Deploy() {
 
   Invoke-Roundhouse -server $dbServer `
                     -database $dbName `
-                    -scriptsDir "$databasesDropDir\MyDatabase"
-                    -restorePath $productionBackup
+                    -scriptsDir "$databasesDropDir\MyDatabase" `
+                    -restorePath $productionBackup `
                     -restoreOptions "MOVE 'MyDatabase' TO '$($dataDir)\$($dbName).mdf', MOVE 'MyDatabase_log' TO '$($dataDir)\$($dbName).ldf', REPLACE, RECOVERY"
 }
 ````````````````
