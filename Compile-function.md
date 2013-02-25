@@ -2,7 +2,7 @@ This function is only called on [[Commit|Commit environment builds]] or [[Local|
 
 Any files you need to do deployment that are part of your source must be copied to the drop location. You can get this directory (a UNC path) from calling the [[Get-BuildDropLocation|Build Helper Cmdlets]] function.
 
-For example, in the script below, any files output from the "MyProject" solution after compilation (like .dll, .exe, or other files) are copied to the the "Bin\MyProject" subdirectory of the drop location for deployment.
+For example, in the script below, any files output from the "MyProject" solution after compilation (like .dll, .exe, or other files) are copied to the the "Binaries" subdirectory of the drop location for deployment.
 
 ``````````````````````````````````````
 function Initialize() {
