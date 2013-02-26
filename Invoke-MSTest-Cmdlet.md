@@ -11,11 +11,11 @@ This cmdlet provides the following essential continuous delivery features:
 #### Example
 ``````````
 function Init() {
-  $globals:currentDirectory = Get-Location
-  $globals:environment      = Get-BuildEnvironment
-  $globals:dropLocation     = Get-BuildDropLocation
+  $global:currentDirectory = Get-Location
+  $global:environment      = Get-BuildEnvironment
+  $global:dropLocation     = Get-BuildDropLocation
 
-  $globals:testsDropDir     = Join-Path $dropLocation AcceptanceTests
+  $global:testsDropDir     = Join-Path $dropLocation AcceptanceTests
 }
 
 function Compile() {
