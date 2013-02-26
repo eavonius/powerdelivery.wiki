@@ -20,8 +20,8 @@ where DropLocation above is the result of the [[Get-BuildDropLocation|Build Help
 ````````````````
 function Init() {
   
-  $dbServer = Get-BuildSetting DatabaseServer
-  $dbName   = Get-BuildSetting DatabaseName
+  $global:dbServer = Get-BuildSetting DatabaseServer
+  $global:dbName   = Get-BuildSetting DatabaseName
 
   $global:databasesDir     = "$currentDirectory\Databases"
   $global:databasesDropDir = "$dropLocation\Databases"
@@ -30,13 +30,13 @@ function Init() {
   # You can skip defining this variable and passing the restore parameters 
   # to the cmdlet until you have a build that's been promoted to production 
   # with a released initial database.
-  $productionBackup = D:\Backups\MyDatabase_Latest.mdf
+  $global:productionBackup = D:\Backups\MyDatabase_Latest.mdf
 
   # This is the directory where SQL will restore your backup on the database 
   # server. You can skip defining this variable and passing the restore 
   # parameters to the cmdlet until you have a build that's been promoted 
   # to production with a released initial database.
-  $dataDir = "C:\Program Files\Microsoft SQL Server\110\MSAS11.MSSQLSERVER\MSSQL\Data"
+  $global:dataDir = "C:\Program Files\Microsoft SQL Server\110\MSAS11.MSSQLSERVER\MSSQL\Data"
 }
 
 function Compile() {
