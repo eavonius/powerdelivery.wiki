@@ -4,13 +4,13 @@ This PowerShell script is [[AddPipeline.ps1|https://github.com/eavonius/powerdel
 
 The syntax of this utility is:
 
-``````````````````````````````````````````````````
+```powershell
 .\AddPipeline.ps1 -name "MyApp" 
                   -collection "http://your-tfsserver/tfs" 
                   -project "My Project" 
                   -controller "MyController" 
                   -dropFolder "\\SERVER\share"
-``````````````````````````````````````````````````
+```
 
 ### Parameters
 
