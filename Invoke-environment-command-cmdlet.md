@@ -3,9 +3,9 @@ The Invoke-EnvironmentCommand cmdlet is used to execute a command on a remote co
 If you use this cmdlet to modify the environment instead of PowerShell's built in *Invoke-Command* function, the benefit is that when running a [[Local|Local environment builds]] build, it will run as a local command installing all the components necessary for deployment on your computer.
 
 ### Example
-````````````````
+```powershell
 Invoke-EnvironmentCommand -server "MyServer" -command "$(whoami)"
-````````````````
+```
 
 ## Invoke-EnvironmentCommand
 ### Parameters
