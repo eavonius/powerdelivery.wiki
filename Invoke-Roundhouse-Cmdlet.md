@@ -17,7 +17,7 @@ where DropLocation above is the result of the [[Get-BuildDropLocation|Build Help
 **IMPORTANT: Call Invoke-Roundhouse only in the [[Deploy|Deploy function]] function.**
 
 ### Example
-````````````````
+```powershell
 function Init() {
   
   $global:dbServer = Get-BuildSetting DatabaseServer
@@ -51,7 +51,7 @@ function Deploy() {
                     -restorePath $productionBackup `
                     -restoreOptions "MOVE 'MyDatabase' TO '$($dataDir)\$($dbName).mdf', MOVE 'MyDatabase_log' TO '$($dataDir)\$($dbName).ldf', REPLACE, RECOVERY"
 }
-````````````````
+```
 
 ## Invoke-Roundhouse
 ### Parameters
