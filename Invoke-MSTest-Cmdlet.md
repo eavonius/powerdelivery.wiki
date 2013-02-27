@@ -9,7 +9,7 @@ This cmdlet provides the following essential continuous delivery features:
 **IMPORTANT**: You can call Invoke-MSTest in the [[TestUnits|TestUnits function]] or [[TestAcceptance|TestAcceptance function]] function.
 
 #### Example
-``````````
+```powershell
 function Init() {
   $global:currentDirectory = Get-Location
   $global:environment      = Get-BuildEnvironment
@@ -37,7 +37,7 @@ function TestAcceptance() {
                 -vsmdi    AcceptanceTests\MyTests.vsmdi `
                 -settings AcceptanceTests\TraceAndTestImpact.testsettings
 }
-``````````
+```
 
 ## Invoke-MSTest
 ### Parameters
