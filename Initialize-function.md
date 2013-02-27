@@ -2,10 +2,10 @@ This is the first function called in your script. You should do things that must
 
 For example:
 
-```````````````````````````````````
+```powershell
 function Initialize() {
-  $currentDirectory = Get-Location
+  $globals:currentDirectory = Get-Location
   $global:myDatabase = Get-BuildSetting -Name 'MyDatabase'
   $global:myWebServer = Get-BuildSetting -Name 'MyWebServer'
 }
-```````````````````````````````````
+```
