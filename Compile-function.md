@@ -4,14 +4,14 @@ Any files you need to do deployment that are part of your source must be copied 
 
 For example, in the script below, any files output from the "MyProject" solution after compilation (like .dll, .exe, or other files) are copied to the the "Binaries" subdirectory of the drop location for deployment.
 
-``````````````````````````````````````
+```powershell
 function Initialize() {
-  $currentDirectory = Get-Location
-  $dropLocation     = Get-BuildDropLocation
-  $environment      = Get-BuildEnvironment
+  $global:currentDirectory = Get-Location
+  $global:dropLocation     = Get-BuildDropLocation
+  $global:environment      = Get-BuildEnvironment
 
-  $projectDir      = Join-Path -Path $currentDirectory -ChildPath MyProject
-  $binariesDropDir = Join-Path -Path $dropLocation -ChildPath Binaries
+  $global:projectDir      = Join-Path -Path $currentDirectory -ChildPath MyProject
+  $global:binariesDropDir = Join-Path -Path $dropLocation -ChildPath Binaries
 }
 function Compile() {
   Invoke-MSBuild -project "$projectDir\MyProject.sln"
