@@ -9,10 +9,10 @@ This cmdlet provides the following essential continuous delivery features:
 3. Reports the status of the compilation back to TFS to be viewed in the build summary. This is important because it allows tests run using mstest.exe to have their run results associated with the compiled assets created using this cmdlet.
 
 #### Example
-``````````
+```powershell
 Invoke-MSBuild -projectFile MyProject/MySolution.sln `
                -properties  @{MyCustomProp = 'SomeValue'; MyOtherProp = 'OtherValue'}
-``````````
+```
 
 ## Invoke-MSBuild
 ### Parameters
