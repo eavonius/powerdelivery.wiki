@@ -2,15 +2,15 @@ The Invoke-Roundhouse cmdlet will run migration scripts on a database using the 
 
 In the [[Compile|Compile function]] function of your build, you should copy the directory containing your roundhouse scripts to a subdirectory of the drop location named "Databases". For example, if you had a database named "MyDatabase" you'd have the following directory in TFS with your scripts:
 
-```````
+```
 $/MyProject/Databases/MyDatabase
-```````
+```
 
 You should copy them in Compile to here:
 
-```````
+```
 \\DropLocation\Databases\MyDatabase
-```````
+```
 
 where DropLocation above is the result of the [[Get-BuildDropLocation|Build Helper Cmdlets]] function.
 
