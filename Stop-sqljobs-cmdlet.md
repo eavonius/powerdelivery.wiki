@@ -4,7 +4,7 @@ If any job is found to be running, it will remain started and any other stopped 
 
 ### Example
 ```powershell
-Stop-SqlJobs -serverName MyServer -jobs Purchasing*
+Stop-SqlJobs -serverName MyServer -jobs "Purchasing*"
 ```
 
 ## Stop-SqlJobs
