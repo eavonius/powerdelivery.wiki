@@ -4,7 +4,7 @@ If you use this cmdlet to modify the environment instead of PowerShell's built i
 
 ### Example
 ```powershell
-Invoke-EnvironmentCommand -server "MyServer" -command "$(whoami)"
+Invoke-EnvironmentCommand -server MyServer -command $(whoami)
 ```
 
 ## Invoke-EnvironmentCommand
