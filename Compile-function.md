@@ -18,4 +18,4 @@ function Compile() {
   mkdir -Force $binariesDropDir | Out-Null
   copy "$projectDir\MyProject\bin\$environment\*.*" $binariesDropDir
 }
-``````````````````````````````````````
+```
