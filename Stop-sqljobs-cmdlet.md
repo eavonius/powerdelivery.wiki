@@ -3,9 +3,9 @@ The Stop-SqlJobs cmdlet can stop one or more sql jobs who's name(s) match the pa
 If any job is found to be running, it will remain started and any other stopped services will be restarted.
 
 ### Example
-````````````````
-Stop-SqlJobs -serverName "MyServer" -jobs "Purchasing*"
-````````````````
+```powershell
+Stop-SqlJobs -serverName MyServer -jobs Purchasing*
+```
 
 ## Stop-SqlJobs
 ### Parameters
