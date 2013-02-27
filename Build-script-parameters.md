@@ -1,6 +1,6 @@
 Your build script must always include the following parameters (which all the templates do for you). You should never set these parameters when running the build locally on your computer.
 
-```````````````````````
+```powershell
 Param (
   [Switch] $onServer,
   $dropLocation,
@@ -13,7 +13,7 @@ Param (
   $collectionUri,
   $priorBuild
 )
-```````````````````````
+```
 
 #### $onServer
 Never set this property when calling your build script locally with PowerShell. It indicates that the build is running on Team Foundation Server.
