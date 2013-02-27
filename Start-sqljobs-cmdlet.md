@@ -2,7 +2,7 @@ The Start-SqlJobs cmdlet can start one or more sql jobs who's name(s) match the 
 
 ### Example
 ```powershell
-Start-SqlJobs -serverName MyServer -jobs Purchasing*
+Start-SqlJobs -serverName MyServer -jobs "Purchasing*"
 ```
 
 ## Start-SqlJobs
