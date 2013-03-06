@@ -29,6 +29,10 @@ Since powerdelivery is really just a thin framework over PowerShell, you can use
 
 [[Set-SSASConnection|Set SSAS Connection Cmdlet]]
 
+### Web
+
+[[Enable-WebDeploy|Enable WebDeploy Cmdlet]]
+
 ### Testing
 
 [[Invoke-MSTest|Invoke MSTest Cmdlet]]
