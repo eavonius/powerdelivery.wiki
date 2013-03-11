@@ -6,19 +6,21 @@ This cmdlet provides the following essential continuous delivery features:
 
 3. Reports the results of the test run back to TFS to be viewed in the build summary.
 
-**IMPORTANT**: You can call Invoke-MSTest in the [[TestUnits|TestUnits function]] or [[TestAcceptance|TestAcceptance function]] function.
+**IMPORTANT**: You can call Invoke-MSTest in the [[TestUnits|TestUnits block]] or [[TestAcceptance|TestAcceptance block]] block.
 
 #### Example
 ```powershell
-function Init() {
-  $global:currentDirectory = Get-Location
-  $global:environment      = Get-BuildEnvironment
-  $global:dropLocation     = Get-BuildDropLocation
+Init {
 
-  $global:testsDropDir     = Join-Path $dropLocation AcceptanceTests
+  $script:currentDirectory = Get-Location
+  $script:environment      = Get-BuildEnvironment
+  $script:dropLocation     = Get-BuildDropLocation
+
+  $script:testsDropDir     = Join-Path $dropLocation AcceptanceTests
 }
 
-function Compile() {
+Compile {
+
   # Compile the tests
   Invoke-MSBuild -projectFile MyTests\MyTests.csproj
 
@@ -31,7 +33,8 @@ function Compile() {
   copy "MyTests\bin\$environment\*.*" $testsDropDir
 }
 
-function TestAcceptance() {
+TestAcceptance {
+
   Invoke-MSTest -list     MyTestList `
                 -results  AcceptanceTests\MyTests.Results.trx `
                 -vsmdi    AcceptanceTests\MyTests.vsmdi `
