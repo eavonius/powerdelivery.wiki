@@ -11,12 +11,12 @@ Make the following modifications on the build agent:
 3. Install [[chocolatey|http://chocolatey.org/]].
 
 2. Open an administrative PowerShell module and run the following commands:
-    ````````````````````````````````````
+    ```powershell
     Set-ExecutionPolicy RemoteSigned
-    ````````````````````````````````````
+    ```
 
 4. Install powerdelivery from a administrative command prompt:
 
-```
-cinst powerdelivery
-```
+    ```
+    cinst powerdelivery
+    ```
