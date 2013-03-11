@@ -17,7 +17,7 @@ Depending on the environment the build is targeting, a sequence of code blocks i
     <td>[[SetupEnvironment|SetupEnvironment block]]</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
   </tr>
   <tr>
-    <td>[[Deploy|Deploy function]]</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
+    <td>[[Deploy|Deploy block]]</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
   </tr>
   <tr>
     <td>[[TestEnvironment|TestEnvironment block]]</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
