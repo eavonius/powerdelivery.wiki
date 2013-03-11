@@ -1,1 +1,0 @@
-Here you should run any automated unit test commands such as MSTest.exe with the included [[Invoke-MSTest|Invoke MSTest Cmdlet]] cmdlet. These tests run after compilation but prior to deployment.
