@@ -30,7 +30,7 @@ Depending on the environment the build is targeting, a sequence of code blocks i
   </tr>
 </table>
 
-All functions are optional and you may choose which to include in your build script depending on what features you'd like your delivery pipeline to support.
+All blocks are optional and you may choose which to include in your pipeline script depending on what features you'd like to support.
 
 ### Optimized compilation
 
