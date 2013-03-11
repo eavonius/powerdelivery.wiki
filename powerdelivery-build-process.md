@@ -1,12 +1,12 @@
 This page describes the process of a powerdelivery script when it is run targeting a single environment (Local, Commit, Test, CapacityTest, or Production).
 
-1. If you queued your build on Team Foundation Server, the server starts your build script passing it [[some parameters|build script parameters]]. If you run the script locally, it sets defaults for these parameters.
+1. If you queued your build on Team Foundation Server, the server starts your build by calling the [[Invoke-Powerdelivery|Invoke Powerdelivery cmdlet]] cmdlet passing it your build script's path and [[some parameters|build script parameters]]. If you run the script locally, you only need to provide the build script to this cmdlet.
 
-2. As one of the parameters, the build determines the target environment and loads [[configuration for the environment|environment configuration]] used by the build script. This configuration is a .csv file that contains name/value pairs of settings specific to the environment.
+2. Powerdelivery determines the target environment and loads [[configuration|environment configuration]] for it for use by the build. This configuration is a .csv file that contains name/value pairs of settings specific to the environment.
 
 3. The build then begins to call code blocks in your script in the order described in the [[environment block matrix]].
 
-4. First [[Init|Initblock]] is called, where you can use the [[Get-BuildSetting|Build Helper Cmdlets]] function to get the values for your environment and store them as global variables.
+4. First [[Init|Initblock]] is called, where you can use the [[Get-BuildSetting|Build Helper Cmdlets]] function to get the values for your environment and store them as script variables.
 
 5. Next, if running a Local or Commit build, the [[Compile|Compile block]] block is called. Here you should run any compilers and copy their output to the drop location for the build. You can get this path using the [[Get-BuildDropLocation|Build Helper Cmdlets]] cmdlet.
 
