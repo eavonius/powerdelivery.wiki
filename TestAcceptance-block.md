@@ -1,0 +1,1 @@
+Here you should run any automated acceptance test commands such as MSTest.exe with the included [[Invoke-MSTest|Invoke MSTest Cmdlet]] cmdlet. These tests run after the [[Deploy|Deploy block]] bock gets called so can interact with anything that was setup during deployment.
