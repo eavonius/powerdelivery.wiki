@@ -15,7 +15,7 @@ Make the following modifications on the build agent:
     Set-ExecutionPolicy RemoteSigned
     ```
 
-4. Install powerdelivery from a administrative command prompt:
+4. Install powerdelivery with chocolatey from a administrative command prompt:
 
     ```
     cinst powerdelivery
