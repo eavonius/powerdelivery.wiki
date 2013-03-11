@@ -1,4 +1,4 @@
-This function is only called on [[Commit|Commit environment builds]] or [[Local|Local Environment builds]] builds. You should run any tools or compilers necessary to create the software assets you will deploy to your environments.
+This block is only called on [[Commit|Commit environment builds]] or [[Local|Local Environment builds]] builds. You should run any tools or compilers necessary to create the software assets you will deploy to your environments.
 
 Any files you need to do deployment that are part of your source must be copied to the drop location. You can get this directory (a UNC path) from calling the [[Get-BuildDropLocation|Build Helper Cmdlets]] function.
 
