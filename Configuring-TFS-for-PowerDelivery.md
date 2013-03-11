@@ -13,3 +13,9 @@ Make the following modifications on the build agent:
     ````````````````````````````````````
 
 3. Install [[chocolatey|http://chocolatey.org/]].
+
+4. Install powerdelivery:
+
+```
+cinst powerdelivery
+```
