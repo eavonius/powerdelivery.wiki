@@ -5,7 +5,7 @@ For example:
 ```powershell
 Init {
   $script:currentDirectory = Get-Location
-  $script:myDatabase = Get-BuildSetting -Name 'MyDatabase'
-  $script:myWebServer = Get-BuildSetting -Name 'MyWebServer'
+  $script:myDatabase = Get-BuildSetting MyDatabase
+  $script:myWebServer = Get-BuildSetting MyWebServer
 }
 ```
