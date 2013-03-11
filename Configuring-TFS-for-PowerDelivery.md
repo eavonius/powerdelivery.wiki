@@ -7,14 +7,15 @@ Make the following modifications on the build agent:
 
 1. Install [[PowerShell 3.0|http://www.microsoft.com/en-us/download/details.aspx?id=34595]] (part of WMF 3.0) if it's not already available on the build agent. 
 
-2. Open an administrative PowerShell module and run the following command:
+
+3. Install [[chocolatey|http://chocolatey.org/]].
+
+2. Open an administrative PowerShell module and run the following commands:
     ````````````````````````````````````
     Set-ExecutionPolicy RemoteSigned
     ````````````````````````````````````
 
-3. Install [[chocolatey|http://chocolatey.org/]].
-
-4. Install powerdelivery:
+4. Install powerdelivery from a administrative command prompt:
 
 ```
 cinst powerdelivery
