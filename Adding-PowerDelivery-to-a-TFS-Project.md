@@ -1,6 +1,6 @@
-You can enable a Microsoft Team Foundation Server project to use powerdelivery in under a minute using the included **AddPipeline** utility. This utility allows you to select from one of several included [[templates|templates]] as a starting point, and creates [[builds targeting each environment|building on tfs]] on Team Foundation Server with a PowerShell script for you to automate deployment. You can run this utility multiple times specifying a different name each time to create a delivery pipeline for each software product you wish to deploy independently.
+You can enable a Microsoft Team Foundation Server project to use powerdelivery in under a minute using the included **Add-Pipeline** cmdlet. This PowerShell cmdlet allows you to select from one of several included [[templates|templates]] as a starting point, and creates [[builds targeting each environment|building on tfs]] on Team Foundation Server with a powerdelivery PowerShell script for you to automate deployment. You can run this cmdlet multiple times specifying a different name each time to create a delivery pipeline for each software product you wish to deploy independently.
 
-This PowerShell script is [[AddPipeline.ps1|https://github.com/eavonius/powerdelivery/blob/master/AddPipeline.ps1]] located in the root directory you extracted powerdelivery to.
+You must have installed powerdelivery from [http://chocolatey.org/packages/PowerDelivery/|chocolatey] before you can run this command.
 
 The syntax of this cmdlet is:
 
@@ -9,7 +9,7 @@ Add-Pipeline -name "MyApp"
              -collection "http://your-tfsserver/tfs" 
              -project "My Project" 
              -controller "MyController" 
-            -dropFolder "\\SERVER\share"
+             -dropFolder "\\SERVER\share"
 ```
 
 ### Parameters
