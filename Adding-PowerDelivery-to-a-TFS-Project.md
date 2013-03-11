@@ -2,14 +2,14 @@ You can enable a Microsoft Team Foundation Server project to use powerdelivery i
 
 This PowerShell script is [[AddPipeline.ps1|https://github.com/eavonius/powerdelivery/blob/master/AddPipeline.ps1]] located in the root directory you extracted powerdelivery to.
 
-The syntax of this utility is:
+The syntax of this cmdlet is:
 
 ```powershell
-.\AddPipeline.ps1 -name "MyApp" 
-                  -collection "http://your-tfsserver/tfs" 
-                  -project "My Project" 
-                  -controller "MyController" 
-                  -dropFolder "\\SERVER\share"
+Add-Pipeline -name "MyApp" 
+             -collection "http://your-tfsserver/tfs" 
+             -project "My Project" 
+             -controller "MyController" 
+            -dropFolder "\\SERVER\share"
 ```
 
 ### Parameters
