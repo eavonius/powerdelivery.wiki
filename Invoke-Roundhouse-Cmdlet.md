@@ -41,6 +41,7 @@ Init {
 }
 
 Compile {
+
   copy -Recurse -Filter *.* $databasesDir $dropLocation
 }
 
