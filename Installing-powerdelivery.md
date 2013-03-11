@@ -2,9 +2,9 @@
 
 3. Install [[chocolatey|http://chocolatey.org/]].
 
-2. Open an administrative PowerShell module and enable signed scripts:
+2. Open an administrative PowerShell module and enable all scripts (I am purchasing a certificate so you can lock down to signed scripts in the near future):
     ```powershell
-    Set-ExecutionPolicy RemoteSigned
+    Set-ExecutionPolicy Unrestricted
     ```
 
 4. Install powerdelivery with chocolatey from a administrative command prompt:
