@@ -11,3 +11,5 @@ Make the following modifications on the build agent:
     ````````````````````````````````````
     Set-ExecutionPolicy RemoteSigned
     ````````````````````````````````````
+
+3. Install [[chocolatey|http://chocolatey.org/]].
