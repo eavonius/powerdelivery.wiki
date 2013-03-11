@@ -10,7 +10,7 @@ Make the following modifications on the build agent:
 
 3. Install [[chocolatey|http://chocolatey.org/]].
 
-2. Open an administrative PowerShell module and run the following commands:
+2. Open an administrative PowerShell module and enable signed scripts:
     ```powershell
     Set-ExecutionPolicy RemoteSigned
     ```
