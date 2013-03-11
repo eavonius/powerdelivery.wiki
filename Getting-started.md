@@ -1,3 +1,5 @@
+### [[Install powerdelivery|Installing powerdelivery]]
+
 ### [[Configure TFS for powerdelivery|Configuring TFS for PowerDelivery]]
 
 ###[[Pick a build template to use|Templates]]
