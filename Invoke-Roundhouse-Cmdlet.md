@@ -14,7 +14,7 @@ You should copy them in Compile to here:
 
 where DropLocation above is the result of the [[Get-BuildDropLocation|Build Helper Cmdlets]] function.
 
-**IMPORTANT: Call Invoke-Roundhouse only in the [[Deploy|Deploy function]] function.**
+**IMPORTANT: Call Invoke-Roundhouse only in the [[Deploy|Deploy block]] block.**
 
 ### Example
 
