@@ -6,8 +6,6 @@ Since powerdelivery is really just a thin framework over PowerShell, you can use
 
 [[Invoke-EnvironmentCommand|Invoke Environment Command Cmdlet]]
 
-[[Mount-IfUNC|Mount If UNC Cmdlet]]
-
 ### Compiling
 [[Invoke-MSBuild|Invoke MSBuild Cmdlet]]
 
