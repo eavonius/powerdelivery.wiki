@@ -4,6 +4,6 @@ For example, you might deploy a web application using MS deploy:
 
 ```powershell
 Deploy {
-    TODO: Show Enable-WebDeploy here
+    # TODO: Show Enable-WebDeploy here
 }
 ```
