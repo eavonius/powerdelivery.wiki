@@ -5,7 +5,7 @@ Depending on the environment the build is targeting, a sequence of code blocks i
     <th>Block</th><th>[[Local|Local Environment Builds]]</th><th>[[Commit|Commit Environment Builds]]</th><th>[[Test|Test Environment Builds]]</th><th>[[Capacity Test|Capacity Test Environment Builds]]</th><th>[[Production|Production Environment Builds]]</th>
   </tr>
   <tr>
-    <td>[[Init|Initialize block]]</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>  
+    <td>[[Init|Init block]]</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>  
   </tr>
   <tr>
     <td>[[Compile|Compile block]]</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td>  
