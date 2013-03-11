@@ -19,32 +19,32 @@ where DropLocation above is the result of the [[Get-BuildDropLocation|Build Help
 ### Example
 
 ```powershell
-function Init() {
+Init {
   
-  $global:dbServer = Get-BuildSetting DatabaseServer
-  $global:dbName   = Get-BuildSetting DatabaseName
+  $script:dbServer = Get-BuildSetting DatabaseServer
+  $script:dbName   = Get-BuildSetting DatabaseName
 
-  $global:databasesDir     = "$currentDirectory\Databases"
-  $global:databasesDropDir = "$dropLocation\Databases"
+  $script:databasesDir     = "$currentDirectory\Databases"
+  $script:databasesDropDir = "$dropLocation\Databases"
 
   # This is the path to the latest production backup on the database server. 
   # You can skip defining this variable and passing the restore parameters 
   # to the cmdlet until you have a build that's been promoted to production 
   # with a released initial database.
-  $global:productionBackup = D:\Backups\MyDatabase_Latest.mdf
+  $script:productionBackup = D:\Backups\MyDatabase_Latest.mdf
 
   # This is the directory where SQL will restore your backup on the database 
   # server. You can skip defining this variable and passing the restore 
   # parameters to the cmdlet until you have a build that's been promoted 
   # to production with a released initial database.
-  $global:dataDir = "C:\Program Files\Microsoft SQL Server\110\MSAS11.MSSQLSERVER\MSSQL\Data"
+  $script:dataDir = "C:\Program Files\Microsoft SQL Server\110\MSAS11.MSSQLSERVER\MSSQL\Data"
 }
 
-function Compile() {
+Compile {
   copy -Recurse -Filter *.* $databasesDir $dropLocation
 }
 
-function Deploy() {
+Deploy {
 
   Invoke-Roundhouse -server $dbServer `
                     -database $dbName `
