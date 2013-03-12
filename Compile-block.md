@@ -10,7 +10,7 @@ Init {
   $script:dropLocation     = Get-BuildDropLocation
   $script:environment      = Get-BuildEnvironment
 
-  $global:binDropDir = Join-Path $dropLocation Binaries
+  $script:binDropDir = Join-Path $dropLocation Binaries
   mkdir -Force $binDropDir | Out-Null
 }
 
