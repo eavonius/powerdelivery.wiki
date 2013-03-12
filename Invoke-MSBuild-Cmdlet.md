@@ -10,7 +10,7 @@ This cmdlet provides the following essential continuous delivery features:
 
 #### Example
 ```powershell
-Invoke-MSBuild -projectFile MyProject/MySolution.sln `
+Invoke-MSBuild MyProject/MySolution.sln `
                -properties  @{MyCustomProp = SomeValue; MyOtherProp = OtherValue}
 ```
 
