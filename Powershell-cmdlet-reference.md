@@ -21,7 +21,7 @@ Since powerdelivery is really just a thin framework over PowerShell, you can use
 
 [[Stop-SqlJobs|Stop SqlJobs Cmdlet]]
 
-[[Invoke-SSIS|Invoke SSIS]]
+[[Invoke-SSIS|Invoke SSIS Cmdlet]]
 
 [[Publish-SSAS|Publish SSAS Cmdlet]]
 
