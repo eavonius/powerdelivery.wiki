@@ -24,8 +24,8 @@ Init {
   $script:dbServer = Get-BuildSetting DatabaseServer
   $script:dbName   = Get-BuildSetting DatabaseName
 
-  $script:databasesDir     = "$currentDirectory\Databases"
-  $script:databasesDropDir = "$dropLocation\Databases"
+  $script:dbDir     = Join-Path $currentDirectory Databases
+  $script:dbDropDir = Join-Path $dropLocation Databases
 
   # This is the path to the latest production backup on the database server. 
   # You can skip defining this variable and passing the restore parameters 
@@ -42,14 +42,14 @@ Init {
 
 Compile {
 
-  copy -Recurse -Filter *.* $databasesDir $dropLocation
+  copy -Recurse -Filter *.* $dbDir $dropLocation
 }
 
 Deploy {
 
   Invoke-Roundhouse -server $dbServer `
                     -database $dbName `
-                    -scriptsDir "$databasesDropDir\MyDatabase" `
+                    -scriptsDir "$dbDropDir\MyDatabase" `
                     -restorePath $productionBackup `
                     -restoreOptions "MOVE 'MyDatabase' TO '$($dataDir)\$($dbName).mdf', MOVE 'MyDatabase_log' TO '$($dataDir)\$($dbName).ldf', REPLACE, RECOVERY"
 }
