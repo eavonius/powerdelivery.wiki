@@ -10,7 +10,7 @@ Invoke-SSIS -package MyPackage.dtsx -server MyServer -packageArgs @{MyCustomArg 
 ## Invoke-SSIS
 ### Parameters
 #### package
-string - A path local to the remote server the package is being executed on. If you had a UNC share on that server "\\MyServer\MyShare" and it was mapped to "D:\Somepath", use "D:\Somepath" here.
+string - A path local to the remote server the package is being executed on. If you had a UNC share on that server "\\\\MyServer\MyShare" and it was mapped to "D:\Somepath", use "D:\Somepath" here.
 #### server
 string - The computer name onto which to execute the package. This computer must have PowerShell 3.0 with WinRM installed, and allow execution of commands from the TFS build server and the account under which the build agent service is running.
 #### packageArgs
