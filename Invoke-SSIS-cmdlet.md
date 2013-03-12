@@ -1,4 +1,4 @@
-The Invoke-SSIS cmdlet is used to execution a Microsoft SQL Integration Services package. This cmdlet runs dtexec.exe on a remote computer. 
+The Invoke-SSIS cmdlet is used to execute a Microsoft SQL Server Integration Services (SSIS) package. This cmdlet runs dtexec.exe on a remote computer. 
 
 Copy your .dtsx packages to a UNC share with the [[Deploy block]] of your script onto each computer you wish to run packages on.
 
