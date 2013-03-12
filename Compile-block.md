@@ -10,13 +10,13 @@ Init {
   $script:dropLocation     = Get-BuildDropLocation
   $script:environment      = Get-BuildEnvironment
 
-  $global:projectDir      = Join-Path -Path $currentDirectory -ChildPath MyProject
-  $global:binariesDropDir = Join-Path -Path $dropLocation -ChildPath Binaries
+  $global:binDropDir = Join-Path $dropLocation Binaries
+  mkdir -Force $binDropDir | Out-Null
 }
 
 Compile {
-  Invoke-MSBuild -project "$projectDir\MyProject.sln"
-  mkdir -Force $binariesDropDir | Out-Null
-  copy "$projectDir\MyProject\bin\$environment\*.*" $binariesDropDir
+  Invoke-MSBuild MyProject.sln
+
+  copy "MyProject\bin\$environment\*.*" $binDropDir
 }
 ```
