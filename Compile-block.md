@@ -11,7 +11,8 @@ Init {
   $script:environment      = Get-BuildEnvironment
 
   $script:binDropDir = Join-Path $dropLocation Binaries
-  mkdir -Force $binDropDir | Out-Null
+
+  mkdir $binDropDir
 }
 
 Compile {
