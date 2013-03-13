@@ -1,6 +1,6 @@
 This page describes the process of a powerdelivery script when it is run targeting a single environment (Local, Commit, Test, CapacityTest, or Production).
 
-1. If you queued your build on Team Foundation Server, the server starts your build by calling the [[Invoke-Powerdelivery|Invoke Powerdelivery cmdlet]] cmdlet passing it your build script's path and [[some parameters|build script parameters]]. If you run the script locally, you only need to provide the build script to this cmdlet.
+1. If you queued your build on Team Foundation Server, the server starts your build by calling the [[Invoke-Powerdelivery|Invoke Powerdelivery cmdlet]] cmdlet passing it your build script's path and some additional parameters. If you run the script locally, you only need to provide the build script to this cmdlet.
 
 2. Powerdelivery determines the target environment and loads [[configuration|environment configuration]] for it for use by the build. This configuration is a .csv file that contains name/value pairs of settings specific to the environment.
 
