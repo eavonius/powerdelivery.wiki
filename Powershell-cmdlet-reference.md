@@ -2,9 +2,13 @@ Since powerdelivery is really just a thin framework over PowerShell, you can use
 
 ### General
 
-[[Build Helper Cmdlets]]
+[[Add-Pipeline|Add Pipeline Cmdlet]]
+
+[[Invoke-Powerdelivery|Invoke Powerdelivery Cmdlet]]
 
 [[Invoke-EnvironmentCommand|Invoke Environment Command Cmdlet]]
+
+[[Build Helper Cmdlets]]
 
 ### Compiling
 [[Invoke-MSBuild|Invoke MSBuild Cmdlet]]
