@@ -16,7 +16,7 @@ Get-Help Add-Pipeline -detailed
       [[Invoke-Powerdelivery|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
     </td>
     <td>
-      <h2>Pipeline Script</h2>
+      <h2>Your Script</h2>
       <p>Provides an "outline" for your script.</p>
       [[Pipeline|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
       [[Init|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
