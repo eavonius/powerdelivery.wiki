@@ -32,7 +32,6 @@ Get-Help Add-Pipeline -detailed
       <h2>Build Information</h2>
       <p>Common information and routines for interacting with the build</p>
       [[Get-BuildAppVersion|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildAppVersion.ps1]]<br />
-      [[Get-BuildAssets|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildAssets.ps1]]<br />
       [[Get-BuildChangeSet|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildChangeSet.ps1]]<br />
       [[Get-BuildCollectionUri|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildCollectionUri.ps1]]<br />
       [[Get-BuildDropLocation|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildDropLocation.ps1]]<br />
@@ -45,7 +44,6 @@ Get-Help Add-Pipeline -detailed
       [[Get-BuildTeamProject|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildTeamProject.ps1]]<br />
       [[Get-BuildUri|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildUri.ps1]]<br />
       [[Get-BuildWorkspaceName|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildWorkspaceName.ps1]]<br />
-      [[Publish-BuildAssets|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Publish-BuildAssets.ps1]]<br />
       [[Write-BuildSummaryMessage|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Write-BuildSummaryMessage.ps1]]<br />
     </td>
     <td>
@@ -71,7 +69,9 @@ Get-Help Add-Pipeline -detailed
     <td>
       <h2>Deployment</h2>
       <p>Push your assets to the target environment</p>
+      [[Get-BuildAssets|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildAssets.ps1]]<br />
       [[Invoke-Roundhouse|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Roundhouse.ps1]]<br />
+      [[Publish-BuildAssets|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Publish-BuildAssets.ps1]]<br />
       [[Publish-SSAS|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Publish-SSAS.ps1]]<br />
       [[Set-SSASConnection|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Set-SSASConnection.ps1]]<br />
       [[Start-SqlJobs|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Start-SqlJobs.ps1]]<br />
