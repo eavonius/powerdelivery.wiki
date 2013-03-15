@@ -11,20 +11,20 @@ Get-Help Add-Pipeline -detailed
     <td>
       <h2>Utilities</h2>
       [[Add-Pipeline|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Add-Pipeline.ps1]]<br />
-      [[Exec]]<br />
-      [[Invoke-Powerdelivery]]<br />
+      [[Exec|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Exec.ps1]]<br />
+      [[Invoke-Powerdelivery|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
     </td>
     <td>
       <h2>Pipeline Script</h2>
-      [[Pipeline]]<br />
-      [[Init]]<br />
-      [[Compile]]<br />
-      [[TestUnits]]<br />
-      [[SetupEnvironment]]<br />
-      [[Deploy]]<br />
-      [[TestEnvironment]]<br />
-      [[TestAcceptance]]<br />
-      [[TestCapacity]]<br />
+      [[Pipeline|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
+      [[Init|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
+      [[Compile|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
+      [[TestUnits|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
+      [[SetupEnvironment|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
+      [[Deploy|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
+      [[TestEnvironment|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Poewrdelivery.ps1]]<br />
+      [[TestAcceptance|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
+      [[TestCapacity|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
     </td>
     <td>
       <h2>Build Information</h2>
