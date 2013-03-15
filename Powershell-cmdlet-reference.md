@@ -28,51 +28,51 @@ Get-Help Add-Pipeline -detailed
     </td>
     <td>
       <h2>Build Information</h2>
-      [[Get-BuildAppVersion]]<br />
-      [[Get-BuildAssets]]<br />
-      [[Get-BuildChangeSet]]<br />
-      [[Get-BuildCollectionUri]]<br />
-      [[Get-BuildDropLocation]]<br />
-      [[Get-BuildEnvironment]]<br />
-      [[Get-BuildName]]<br />
-      [[Get-BuildNumber]]<br />
-      [[Get-BuildOnServer]]<br />
-      [[Get-BuildRequestedBy]]<br />
-      [[Get-BuildSetting]]<br />
-      [[Get-BuildTeamProject]]<br />
-      [[Get-BuildUri]]<br />
-      [[Get-BuildWorkspaceName]]<br />
-      [[Publish-BuildAssets]]<br />
-      [[Write-BuildSummaryMessage]]<br />
+      [[Get-BuildAppVersion|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildAppVersion.ps1]]<br />
+      [[Get-BuildAssets|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildAssets.ps1]]<br />
+      [[Get-BuildChangeSet|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildChangeSet.ps1]]<br />
+      [[Get-BuildCollectionUri|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildCollectionUri.ps1]]<br />
+      [[Get-BuildDropLocation|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildDropLocation.ps1]]<br />
+      [[Get-BuildEnvironment|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildEnvironment.ps1]]<br />
+      [[Get-BuildName|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildName.ps1]]<br />
+      [[Get-BuildNumber|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildNumber.ps1]]<br />
+      [[Get-BuildOnServer|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildOnServer.ps1]]<br />
+      [[Get-BuildRequestedBy|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildRequestedBy.ps1]]<br />
+      [[Get-BuildSetting|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildSetting.ps1]]<br />
+      [[Get-BuildTeamProject|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildTeamProject.ps1]]<br />
+      [[Get-BuildUri|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildUri.ps1]]<br />
+      [[Get-BuildWorkspaceName|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildWorkspaceName.ps1]]<br />
+      [[Publish-BuildAssets|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Publish-BuildAssets.ps1]]<br />
+      [[Write-BuildSummaryMessage|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Write-BuildSummaryMessage.ps1]]<br />
     </td>
     <td>
       <h2>Delivery Modules</h2>
-      [[Get-BuildDeliveryModulesFolder]]<br />
-      [[Import-DeliveryModule]]<br />
+      [[Get-BuildDeliveryModulesFolder|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildDeliveryModulesFolder.ps1]]<br />
+      [[Import-DeliveryModule|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Import-DeliveryModule.ps1]]<br />
     </td>
   </tr>
   <tr valign="top">
     <td>
       <h2>Compilation</h2>
-      [[Invoke-MSBuild]]<br />
-      [[Update-AssemblyInfoFiles]]<br />
+      [[Invoke-MSBuild|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-MSBuild.ps1]]<br />
+      [[Update-AssemblyInfoFiles|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Update-AssemblyInfoFiles.ps1]]<br />
     </td>
     <td>
       <h2>Environment</h2>
-      [[Enable-WebDeploy]]<br />
-      [[Invoke-EnvironmentCommand]]<br />
+      [[Enable-WebDeploy|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Enable-WebDeploy.ps1]]<br />
+      [[Invoke-EnvironmentCommand|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-EnvironmentCommand.ps1]]<br />
     </td>
     <td>
       <h2>Deployment</h2>
-      [[Invoke-Roundhouse]]<br />
-      [[Publish-SSAS]]<br />
-      [[Set-SSASConnection]]<br />
-      [[Start-SqlJobs]]<br />
-      [[Stop-SqlJobs]]<br />
+      [[Invoke-Roundhouse|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Roundhouse.ps1]]<br />
+      [[Publish-SSAS|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Publish-SSAS.ps1]]<br />
+      [[Set-SSASConnection|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Set-SSASConnection.ps1]]<br />
+      [[Start-SqlJobs|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Start-SqlJobs.ps1]]<br />
+      [[Stop-SqlJobs|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Stop-SqlJobs.ps1]]<br />
     </td>
     <td>
       <h2>Testing</h2>
-      [[Invoke-MSTest]]
+      [[Invoke-MSTest|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-MSTest.ps1]]
     </td>
   </tr>
 </table>
