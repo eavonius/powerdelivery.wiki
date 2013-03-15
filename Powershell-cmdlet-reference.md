@@ -10,12 +10,14 @@ Get-Help Add-Pipeline -detailed
   <tr valign="top">
     <td>
       <h2>Utilities</h2>
+      <p>Create a pipeline, build one, or run an executable.</p>
       [[Add-Pipeline|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Add-Pipeline.ps1]]<br />
       [[Exec|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Exec.ps1]]<br />
       [[Invoke-Powerdelivery|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
     </td>
     <td>
       <h2>Pipeline Script</h2>
+      <p>Provides an "outline" for your script.</p>
       [[Pipeline|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
       [[Init|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
       [[Compile|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Powerdelivery.ps1]]<br />
@@ -28,6 +30,7 @@ Get-Help Add-Pipeline -detailed
     </td>
     <td>
       <h2>Build Information</h2>
+      <p>Common information and routines for interacting with the build</p>
       [[Get-BuildAppVersion|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildAppVersion.ps1]]<br />
       [[Get-BuildAssets|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildAssets.ps1]]<br />
       [[Get-BuildChangeSet|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildChangeSet.ps1]]<br />
@@ -47,6 +50,7 @@ Get-Help Add-Pipeline -detailed
     </td>
     <td>
       <h2>Delivery Modules</h2>
+      <p>Create a PowerShell module that hooks into powerdelivery enabling reuse</p>
       [[Get-BuildDeliveryModulesFolder|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildDeliveryModulesFolder.ps1]]<br />
       [[Import-DeliveryModule|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Import-DeliveryModule.ps1]]<br />
     </td>
@@ -54,16 +58,19 @@ Get-Help Add-Pipeline -detailed
   <tr valign="top">
     <td>
       <h2>Compilation</h2>
+      <p>Make your code runnable</p>
       [[Invoke-MSBuild|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-MSBuild.ps1]]<br />
       [[Update-AssemblyInfoFiles|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Update-AssemblyInfoFiles.ps1]]<br />
     </td>
     <td>
       <h2>Environment</h2>
+      <p>Configure nodes in which your products will run</p>
       [[Enable-WebDeploy|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Enable-WebDeploy.ps1]]<br />
       [[Invoke-EnvironmentCommand|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-EnvironmentCommand.ps1]]<br />
     </td>
     <td>
       <h2>Deployment</h2>
+      <p>Push your assets to the target environment</p>
       [[Invoke-Roundhouse|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Roundhouse.ps1]]<br />
       [[Publish-SSAS|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Publish-SSAS.ps1]]<br />
       [[Set-SSASConnection|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Set-SSASConnection.ps1]]<br />
@@ -72,6 +79,7 @@ Get-Help Add-Pipeline -detailed
     </td>
     <td>
       <h2>Testing</h2>
+      <p>Make sure everything works!</p>
       [[Invoke-MSTest|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-MSTest.ps1]]
     </td>
   </tr>
