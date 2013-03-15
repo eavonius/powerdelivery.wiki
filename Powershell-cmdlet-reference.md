@@ -1,6 +1,6 @@
 Since powerdelivery is really just a thin framework over PowerShell, you can use any cmdlets you like. The cmdlets included however are essential to most automation tasks and will greatly reduce the amount of script code you'll  need to write.
 
-The links below point to the source on github. You can get help from within PowerShell after you've installed powerdelivery by typing Get-Help <Command> -detailed. For example:
+The links below point to the source on github. You can get help from within PowerShell after you've installed powerdelivery by typing Get-Help [Command] -detailed. For example:
 
 ```powershell
 Get-Help Add-Pipeline -detailed
