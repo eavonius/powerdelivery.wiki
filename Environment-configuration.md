@@ -1,21 +1,21 @@
 Whenever a build runs, it looks for a file with a name that matches this pattern:
 
 ```````````````````````````
-[ScriptName][EnvironmentName]Environment.csv
+[ScriptName][EnvironmentName]Environment
 ```````````````````````````
 
-where *ScriptName* is the name of the build script (ending in .ps1) and *EnvironmentName* is "Local", "Test", or "Production" for example, depending on the target build environment.
+where *ScriptName* is the name of the build script (ending in .ps1) and *EnvironmentName* is "Local", "Test", or "Production" for example, depending on the target build environment. You can use comma separated (.csv) files, or Yet Another Markup Language (.yaml) files.
 
 For example, if your script was named "RecipeManager", powerdelivery would expect to find the following environment configuration files:
 
 ```````````````````````````````````````````
-RecipeManagerLocalEnvironment.csv
-RecipeManagerCommitEnvironment.csv
-RecipeManagerTestEnvironment.csv
-RecipeManagerCapacityTestEnvironment.csv
-RecipeManagerProductionEnvironment.csv
+RecipeManagerLocalEnvironment.yml
+RecipeManagerCommitEnvironment.yml
+RecipeManagerTestEnvironment.yml
+RecipeManagerCapacityTestEnvironment.yml
+RecipeManagerProductionEnvironment.yml
 ```````````````````````````````````````````
 
-All the name/value pairs in the CSV file are loaded and then made available to your script via the [[Get-BuildSetting|Build Helper Cmdlets]] cmdlet.
+All the name/value pairs in the CSV file, or the "root" (top level) YAML settings are loaded and then made available to your script via the [[Get-BuildSetting|Build Helper Cmdlets]] cmdlet.
 
-If you need a value to be an array or hash, just include a PowerShell array or hash statement in the value of the csv row. You can refer to it as a PowerShell array or hash in your script.
+To simulate arrays and nested structes in CSV, you need to use special separators and string parsing. It is for this reason YAML configuration is advised.
