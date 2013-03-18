@@ -18,4 +18,26 @@ RecipeManagerProductionEnvironment.yml
 
 All the name/value pairs in the CSV file, or the "root" (top level) YAML settings are loaded and then made available to your script via the [[Get-BuildSetting|Build Helper Cmdlets]] cmdlet.
 
+For example if the file RecipeManagerLocalEnvironment.yml contained the following:
+
+```yml
+database: 
+  server: localhost
+  name: MyDatabase
+website:
+  url: http://localhost:8080
+  port: 8080
+  directory: MyWebsite
+connectionString: Initial Catalog=MyDatabase;Server=localhost;Trusted Connection=yes
+```
+
+You can retrieve these values using the included **Get-BuildSetting** cmdlet like so:
+
+```powershell
+$database = Get-BuildSetting database
+$server = $database.server
+
+$connectionString = Get-Build-Setting connectionString
+```
+
 To simulate arrays and nested structes in CSV, you need to use special separators and string parsing. It is for this reason YAML configuration is advised.
