@@ -1,3 +1,5 @@
+A key part of continuous delivery is feeling confident your deployment will work in environments consistently. Powerdelivery uses environment configuration files to allow you to write one script, and use configuration files to keep the differences. This helps instill confidence in deployment since the activities are consistent in your dev, test, and production environment. 
+
 Whenever a build runs, it looks for a file with a name that matches this pattern:
 
 ```
