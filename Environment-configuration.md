@@ -4,7 +4,7 @@ Whenever a build runs, it looks for a file with a name that matches this pattern
 [ScriptName][EnvironmentName]Environment
 ```````````````````````````
 
-where *ScriptName* is the name of the build script (ending in .ps1) and *EnvironmentName* is "Local", "Test", or "Production" for example, depending on the target build environment. You can use comma separated (.csv) files, or Yet Another Markup Language (.yaml) files.
+where *ScriptName* is the name of the build script (ending in .ps1) and *EnvironmentName* is "Local", "Test", or "Production" for example, depending on the target build environment. You can use comma separated (.csv) files, or Yet Another Markup Language (.yml) files.
 
 For example, if your script was named "RecipeManager", powerdelivery would expect to find the following environment configuration files:
 
