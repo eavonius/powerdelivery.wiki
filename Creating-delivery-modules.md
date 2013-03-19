@@ -10,7 +10,33 @@ To create a delivery module:
 
 3. Add a function Initialize-[Module]DeliveryModule at the top of your module. This function will be invoked when your module is first loaded into a delivery script. For example, the included MSBuild delivery module declares the following function:
 
-```powershell
-function Initialize-MSBuildDeliveryModule {
-}
-```
+   ```powershell
+   function Initialize-MSBuildDeliveryModule {
+   }
+   ```
+
+4. Call [[Register-DeliveryModuleHook]] to hook any delivery pipeline functions you wish to hook. For example, to have your module's code execute before the [[Compile block]], put this code inside your module's Initialize function:
+
+   ```powershell
+   Register-DeliveryModuleHook 'PreCompile' {
+      # Put your code here to do things prior to compilation
+   }
+   ```
+
+5. A common use of modules is to perform actions based on configuration included in the [[Environment configuration]] file. General environment-specific settings for the build will be in the *Settings* section, and you can put your own settings for your module in a section named after your module. The example environment configuration file below shows where the MSBuild module puts its settings:
+
+   ```yml
+   Settings:
+      Setting1: Hello
+      Setting2: World
+
+   MSBuild:
+      MyProject:
+         ProjectFile: MyProject.proj
+   ```
+
+6. Import the module to use it at the top of a delivery script. For example, to use the MSBuild module (which will automatically build projects configured in the MSBuild YAML configuration section if present):
+
+   ```powershell
+   Import-DeliveryModule MSBuild
+   ```
