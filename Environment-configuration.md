@@ -22,7 +22,26 @@ RecipeManagerProductionEnvironment.yml
 
 ### Retrieving values from configuration files
 
-All the name/value pairs in the CSV file, or the "root" (top level) YAML settings are loaded and then made available to your script via the [[Get-BuildSetting|Build Helper Cmdlets]] cmdlet.
+#### Comma Separated Value (.csv) configuration
+
+When using .csv files, you can use the [[Get-BuildSetting|Build Helper Cmdlets]] cmdlet to retrieve values in your script. You must have a name and value header column at the top of the file. For example, if you had the following in your .csv file:
+
+```csv
+Name,Value
+Database,MyDB
+Server,localhost
+```
+
+You can retrieve them with the following PowerShell script:
+
+```powershell
+$database = Get-BuildSetting Database
+$server = Get-BuildSetting Server
+```
+
+#### Yet Another Markup Language (.yml) configuration
+
+When using .yml files the top level (root) settings in your file can be accessed using the [[Get-BuildSetting|Build Helper Cmdlets]] cmdlet.
 
 For example if the file RecipeManagerLocalEnvironment.yml contained the following:
 
