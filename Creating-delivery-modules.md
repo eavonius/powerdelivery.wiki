@@ -25,7 +25,7 @@ To create a delivery module:
 
 5. A common use of modules is to perform actions based on configuration included in the [[Environment configuration]] file. General environment-specific settings for the build will be in the *Settings* section, and you can put your own settings for your module in a section named after your module. The example environment configuration file below shows where the MSBuild module puts its settings:
 
-   ```yml
+   ```yaml
    Settings:
       Setting1: Hello
       Setting2: World
