@@ -49,7 +49,7 @@ Get-Help Add-Pipeline -detailed
     <td width="25%">
       <h2>Delivery Modules</h2>
       <p>Create a PowerShell module that hooks into powerdelivery enabling reuse</p>
-      [[Get-YamlConfig|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-YamlConfig.ps1]]<br />
+      [[Get-BuildYamlConfig|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildYamlConfig.ps1]]<br />
       [[Import-DeliveryModule|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Import-DeliveryModule.ps1]]<br />
       [[Register-DeliveryModuleHook|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Register-DeliveryModuleHook.ps1]]<br />
     </td>
