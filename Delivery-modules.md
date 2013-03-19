@@ -1,0 +1,11 @@
+For many delivery tasks, writing code in your script will be necessary to have complete control over its execution and to perform product-specific logic. However, there are many cases where some code that performs a delivery activity happens many times, and reusing this code is necessary. 
+
+Delivery modules provide a solution to this by allowing you to create PowerShell modules that hook into the various blocks along the delivery pipeline to perform activities. Powerdelivery includes the modules listed below, and you can create your own.
+
+[[Chocolatey Delivery Module]]
+
+[[MSBuild Delivery Module]]
+
+[[WebDeploy Delivery Module]]
+
+[[Roundhouse Delivery Module]]
