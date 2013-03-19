@@ -23,16 +23,14 @@ To create a delivery module:
    }
    ```
 
-5. A common use of modules is to perform actions based on configuration included in the [[Environment configuration]] file. General environment-specific settings for the build will be in the *Settings* section, and you can put your own settings for your module in a section named after it. The example environment configuration file below shows where the MSBuild module puts its settings:
+5. A common use of modules is to perform actions based on configuration included in the [[Environment configuration]] file. General environment-specific settings for the build will be in the *Settings* section, and you can put your own settings for your module in a section named after it. The example environment configuration file below shows an example where the MSBuild module is configured to build two projects:
 
    ```yaml
-   Settings:
-      Setting1: Hello
-      Setting2: World
-
    MSBuild:
-      MyProject:
-         ProjectFile: MyProject.proj
+      WebSite:
+         ProjectFile: MyWebSite\MyWebSite.proj
+      AcceptanceTests:
+         ProjectFile: MyWebSite.Acceptance\MyWebSite.Acceptance.proj
    ```
 
 6. Import the module to use it at the top of a delivery script. For example, to use the MSBuild module (which will automatically build projects configured in the MSBuild YAML configuration section if present):
