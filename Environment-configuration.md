@@ -26,7 +26,7 @@ RecipeManagerProductionEnvironment.yml
 
 When using .csv files, you can use the [[Get-BuildSetting|Build Helper Cmdlets]] cmdlet to retrieve values in your script. You must have a name and value header column at the top of the file. For example, if you had the following in your .csv file:
 
-```csv
+```
 Name,Value
 Database,MyDB
 Server,localhost
