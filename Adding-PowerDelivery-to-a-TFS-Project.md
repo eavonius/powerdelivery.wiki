@@ -21,11 +21,11 @@ Required. The name of the product or component that will be delivered by this pi
 Optional. The name of a directory within the "Templates" directory of wherever you extracted powerdelivery to. The default is "Blank". A template minimally must have the following files:
 ``````````````````````````````````````````````````
 Build.ps1
-BuildLocalEnvironment.csv
-BuildCommitEnvironment.csv
-BuildTestEnvironment.csv
-BuildCapacityTestEnvironment.csv
-BuildProductionEnvironment.csv
+BuildLocalEnvironment[.csv or .yml]
+BuildCommitEnvironment.[csv or .yml]
+BuildTestEnvironment.[csv or .yml]
+BuildCapacityTestEnvironment.[csv or .yml]
+BuildProductionEnvironment.[csv or .yml]
 ``````````````````````````````````````````````````
 Check out the [[templates page|templates]] for more about which to use.
 
