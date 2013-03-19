@@ -22,7 +22,7 @@ All the name/value pairs in the CSV file, or the "root" (top level) YAML setting
 
 For example if the file RecipeManagerLocalEnvironment.yml contained the following:
 
-```yml
+```yaml
 Settings:
   ConnectionString: Initial Catalog=MyDatabase;Server=localhost;Trusted Connection=yes
   Database: 
@@ -36,7 +36,7 @@ You can retrieve these values using the included **Get-BuildSetting** cmdlet lik
 $database = Get-BuildSetting Database
 $server = $database.Server
 
-$connectionString = Get-Build-Setting ConnectionString
+$connectionString = Get-BuildSetting ConnectionString
 ```
 
 To simulate arrays and nested structes in CSV, you need to use special separators and string parsing. It is for this reason YAML configuration is advised.
