@@ -2,10 +2,7 @@ For many delivery tasks, writing code in your script will be necessary to have c
 
 Delivery modules provide a solution to this by allowing you to create PowerShell modules that hook into the various blocks along the delivery pipeline to perform activities. Powerdelivery includes the modules listed below, and you can create your own.
 
-[[Chocolatey Delivery Module]]
-
-[[MSBuild Delivery Module]]
-
-[[WebDeploy Delivery Module]]
-
-[[Roundhouse Delivery Module]]
+[[Chocolatey|Chocolatey Delivery Module]]<br />
+[[MSBuild|MSBuild Delivery Module]]<br />
+[[WebDeploy|WebDeploy Delivery Module]]<br />
+[[Roundhouse|Roundhouse Delivery Module]]<br />
