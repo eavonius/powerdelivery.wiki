@@ -15,7 +15,7 @@ To create a delivery module:
    }
    ```
 
-4. Call [[Register-DeliveryModuleHook]] to hook any delivery pipeline functions you wish to hook. For example, to have your module's code execute before the [[Compile block]], put this code inside your module's Initialize function:
+4. Call [[Register-DeliveryModuleHook]] to hook any delivery pipeline functions you wish to extend the behavior of. For example, to have your module's code execute before the [[Compile block]], put this code inside your module's Initialize function:
 
    ```powershell
    Register-DeliveryModuleHook 'PreCompile' {
