@@ -28,7 +28,7 @@ Key Continuous Delivery Principles
 This project tries to help you meet the following principles in Continuous Delivery.
 
 #### Centralized configuration
-Keep your environment specific settings in .csv files.
+Keep your environment specific settings in comma-separated value (.csv) or Yet Another Markup Language (YAML .yml) files.
 
 #### Environment change management
 Lock your environments down from operations personnel and use scripting to make modifications to them instead.
