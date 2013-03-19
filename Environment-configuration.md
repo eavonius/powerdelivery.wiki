@@ -22,6 +22,8 @@ RecipeManagerProductionEnvironment.yml
 
 ### Retrieving values from configuration files
 
+Depending on what type of file you use to store your configuration, you can use the settings differently.
+
 #### Comma Separated Value (.csv) configuration
 
 When using .csv files, you can use the [[Get-BuildSetting|Build Helper Cmdlets]] cmdlet to retrieve values in your script. You must have a name and value header column at the top of the file. For example, if you had the following in your .csv file:
