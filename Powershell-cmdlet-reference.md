@@ -32,6 +32,7 @@ Get-Help Add-Pipeline -detailed
       <h2>Build Information</h2>
       <p>Common information and routines for interacting with the build</p>
       [[Get-BuildAppVersion|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildAppVersion.ps1]]<br />
+      [[Get-BuildAssemblyVersion|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildAssemblyVersion.ps1]]<br />
       [[Get-BuildChangeSet|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildChangeSet.ps1]]<br />
       [[Get-BuildCollectionUri|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildCollectionUri.ps1]]<br />
       [[Get-BuildDropLocation|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildDropLocation.ps1]]<br />
