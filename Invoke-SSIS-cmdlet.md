@@ -1,13 +1,13 @@
-The Invoke-SSIS cmdlet is used to execute a Microsoft SQL Server Integration Services (SSIS) package. This cmdlet runs dtexec.exe on a remote computer. 
+The Invoke-SSISPackage cmdlet is used to execute a Microsoft SQL Server Integration Services (SSIS) package. This cmdlet runs dtexec.exe on a remote computer. 
 
 Copy your .dtsx packages to a UNC share within the [[Deploy block]] of your script onto each computer you wish to run packages on.
 
 #### Example
 ```powershell
-Invoke-SSIS -package MyPackage.dtsx -server MyServer -packageArgs @{MyCustomArg = SomeValue}
+Invoke-SSISPackage -package MyPackage.dtsx -server MyServer -packageArgs @{MyCustomArg = SomeValue}
 ```
 
-## Invoke-SSIS
+## Invoke-SSISPackage
 ### Parameters
 #### package
 string - A path local to the remote server the package is being executed on. If you had a UNC share on that server "\\\\MyServer\MyShare" and it was mapped to "D:\Somepath", use "D:\Somepath" here.
