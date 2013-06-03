@@ -30,7 +30,7 @@ To create a delivery module:
    Import-DeliveryModule MSBuild
    ```
 
-2. A common use of modules is to perform actions based on configuration included in the [[Environment configuration]] file. General environment-specific settings for the build will be in the *Settings* section, and you can put your own settings for your module in a section named after it. The example environment configuration file below shows an example where the MSBuild module is configured to build two projects:
+2. A common use of modules is to perform actions based on configuration included in the [[Module configuration]] file. You can put your own settings for your module in a section named after it. The example module configuration file below shows an example where the MSBuild module is configured to build two projects:
 
    ```yaml
    MSBuild:
