@@ -1,0 +1,1 @@
+If you have a **packages.config** file in the root of your source code, Chocolatey will be run on it to automatically install any dependencies on your build server.
