@@ -73,6 +73,7 @@ Get-Help Add-Pipeline -detailed
       <p>Push your assets to the target environment</p>
       [[Get-BuildAssets|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Get-BuildAssets.ps1]]<br />
       [[Invoke-Roundhouse|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-Roundhouse.ps1]]<br />
+      [[Invoke-SSIS|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Invoke-SSIS.ps1]]<br />
       [[Publish-BuildAssets|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Publish-BuildAssets.ps1]]<br />
       [[Publish-SSAS|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Publish-SSAS.ps1]]<br />
       [[Set-SSASConnection|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Set-SSASConnection.ps1]]<br />
