@@ -2,7 +2,7 @@
 
 3. Install [[chocolatey|http://chocolatey.org/]].
 
-2. Open an administrative PowerShell module and enable all scripts (I am purchasing a certificate so you can lock down to signed scripts in the near future):
+2. Open an administrative PowerShell console and enable all scripts (I am purchasing a certificate so you can lock down to signed scripts in the near future):
     ```powershell
     Set-ExecutionPolicy Unrestricted
     ```
