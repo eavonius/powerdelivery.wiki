@@ -7,7 +7,7 @@ Because PowerDelivery will deploy to your dev, test, and production servers, any
     Set-ExecutionPolicy Unrestricted
     ```
 
-3. Download the [[Enable-BuildDeployment|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/enable-buildDeployment.ps1]] script to your target environment node.
+3. Download the [[Enable-BuildDeployment|https://github.com/eavonius/powerdelivery/blob/master/enable-buildDeployment.ps1]] script to your target environment node.
 
 4. Open an administrative PowerShell console and change directory to where you downloaded the script. Execute it by running the following command:
     ```powershell
