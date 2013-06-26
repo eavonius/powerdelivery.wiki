@@ -77,8 +77,8 @@ Get-Help Add-Pipeline -detailed
       [[Publish-BuildAssets|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Publish-BuildAssets.ps1]]<br />
       [[Publish-SSAS|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Publish-SSAS.ps1]]<br />
       [[Set-SSASConnection|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Set-SSASConnection.ps1]]<br />
-      [[Start-SqlJobs|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Start-SqlJobs.ps1]]<br />
-      [[Stop-SqlJobs|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Stop-SqlJobs.ps1]]<br />
+      [[Enable-SqlJobs|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Enable-SqlJobs.ps1]]<br />
+      [[Disable-SqlJobs|https://github.com/eavonius/powerdelivery/blob/master/PowerDelivery/Disable-SqlJobs.ps1]]<br />
     </td>
     <td width="25%">
       <h2>Testing</h2>
