@@ -42,5 +42,5 @@ Prevent production builds from being deployed by the same team as those who deve
 #### Traceability
 Know exactly which TFS changeset was used to compile any binary, and what changes were made to the environment as part of any deployment.
 
-### Repeatable deployment
+#### Repeatable deployment
 PowerDelivery encourages you to try and keep as much logic in your deployment process the same between development, test, and production deployments and keep the differences in configuration. This is to try and improve the confidence in your delivery process to release things into production that have already been truly vetted in your prior environments.
