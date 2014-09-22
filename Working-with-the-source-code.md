@@ -29,8 +29,14 @@ This will give you a *gh-pages* subdirectory where you can work with the site, a
 
 1. Add the path to your **master** directory containing the source (D:\Projects\powerdelivery\master in the example above) to the PSMODULEPATH environment variable.
 
-1. Close and re-open any PowerShell windows you were using. This will force any runs of powerdelivery to use the local source copy.
+1. If you have any open PowerShell Windows, you need to execute the following to reload it from the new location:
+```powershell
+Import-Module powerdelivery -Force
+```
+You should also do this anytime you make a change to the source and want to test it.
 
 ##### To test builds on TFS using your local copy:
 
 Follow the same instructions as above, but you will need to **restart the Visual Studio TFS Build Agent service** on your build agent computer after the last step. This will cause the build agent to pick up the new PSMODULEPATH entry pointing to the local source version of powerdelivery.
+
+You should also restart this service anytime you make a change to the source and want to test it.
