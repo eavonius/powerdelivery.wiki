@@ -1,1 +1,0 @@
-Here you should run any smoke test commands that can be used to make sure the deployment went successfully. You might ping web servers or services, try accessing a load balancer, or check that an install completed successfully that was kicked off in the [[SetupEnvironment|SetupEnvironment block]] block.
