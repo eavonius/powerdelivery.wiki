@@ -1,1 +1,0 @@
-A commit build is only used by the development team and runs any time a checkin occurs. If you have a really long running compile step, you can choose to configure it to run manually just like any other TFS build.
