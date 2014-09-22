@@ -1,1 +1,0 @@
-This page describes ports on the network that should be opened between various servers.
