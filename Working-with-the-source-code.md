@@ -21,7 +21,7 @@ This will give you a *gh-pages* subdirectory where you can work with the site, a
 
 ### Running a development version of powerdelivery
 
-To test builds locally using your local copy:
+##### To test builds locally using your local copy:
 
 1. Edit the system environment variable named **PSMODULEPATH** and check to see if you already have a copy of powerdelivery in that path. It would be listed as a subdirectory of the Chocolatey directory (assuming you installed it from there). 
 
@@ -31,6 +31,6 @@ To test builds locally using your local copy:
 
 1. Close and re-open any PowerShell windows you were using. This will force any runs of powerdelivery to use the local source copy.
 
-To test builds on TFS using your local copy:
+##### To test builds on TFS using your local copy:
 
 Follow the same instructions as above, but you will need to **restart the Visual Studio TFS Build Agent service** on your build agent computer after the last step. This will cause the build agent to pick up the new PSMODULEPATH entry pointing to the local source version of powerdelivery.
