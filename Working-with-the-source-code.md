@@ -44,5 +44,5 @@ You should also restart this service anytime you make a change to the source and
 ### To work with the github pages site
 
 1. Checkout the gh-pages branch
-1. Install (Jekkyl on Windows)[http://jekyll-windows.juthilo.com/] including Pygments with Python.
+1. Install [Jekkyl on Windows](http://jekyll-windows.juthilo.com/) including Pygments with Python.
 1. Run .\server.ps1 from the root of the branch in PowerShell.
