@@ -1,6 +1,6 @@
 ### Using powerdelivery
 
-If you just want to use powerdelivery, you can [read the full documentation here](htts://www.powerdelivery.io).
+If you just want to use powerdelivery, you can [read the full documentation here](http://www.powerdelivery.io).
 
 ### Developing powerdelivery
 
