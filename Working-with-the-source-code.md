@@ -35,12 +35,6 @@ Import-Module powerdelivery -Force
 ```
     You should also do this anytime you make a change to the source and want to test it.
 
-##### To test builds on TFS using your local copy:
-
-Follow the same instructions as above, but you will need to **restart the Visual Studio TFS Build Agent service** on your build agent computer after the last step. This will cause the build agent to pick up the new PSMODULEPATH entry pointing to the local source version of powerdelivery.
-
-You should also restart this service anytime you make a change to the source and want to test it.
-
 ### To work with the github pages site
 
 1. Checkout the gh-pages branch
