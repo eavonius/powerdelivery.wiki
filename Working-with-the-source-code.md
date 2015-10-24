@@ -27,7 +27,7 @@ This will give you a *gh-pages* subdirectory where you can work with the site, a
 
 1. If the path to powerdelivery exists pointing to Chocolatey, you will want to *remove* that path from the PSMODULE path environment variable.
 
-1. Add the path to your **master** directory containing the source (D:\Projects\powerdelivery\master in the example above) to the PSMODULEPATH environment variable.
+1. Add the path to your **master\Modules** directory containing the source (D:\Projects\powerdelivery\master\Modules in the example above) to the PSMODULEPATH environment variable.
 
 1. If you have any open PowerShell Windows, you need to execute the following to reload it from the new location:
     ```powershell
